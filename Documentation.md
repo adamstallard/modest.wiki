@@ -1,7 +1,7 @@
 ## Contents
 * [Installation](#installation)
 * [Preparing a Directory](#preparing-a-directory)
-* [Creating -pre files](#creating-pre-files)
+* [Creating ``-pre`` files](#creating-pre-files)
 * [Previewing Modest Code](#previewing-modest-code)
     * [Including Modules](#including-modules)
 
