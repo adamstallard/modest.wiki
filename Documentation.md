@@ -202,17 +202,24 @@ __animal.xml__
 __example-pre.xhtml__
 
     ...
-    <animal>
+    <animal id="frog">
       <name>Frog</name>
+      <weight/>
     </animal>
     ...
 
 __example.xhtml__
 
     ...
-    <div class="animal">
+    <div class="animal" id="frog">
       <h1 class="name">Frog</h1>
+      <p class="weight></p>
     </div>
     ...
 
 __addAges.js__
+
+    ...
+    $('#frog .age').html(frog.age);
+    ...
+
