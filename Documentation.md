@@ -226,10 +226,10 @@ __example.xhtml__
     </div>
     ...
 
-__addAges.js__
+__addWeights.js__
 
     ...
-    $('#frog .age').html(frog.age);
+    $('#frog .weight').html(frog.weight);
     ...
 
 #### Attribute Parameters<a id="attribute-parameters"/>
