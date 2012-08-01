@@ -14,6 +14,7 @@
         * [Simple parameters](#simple-parameters)
         * [Multiple parameters](#multiple-parameters)
         * [Unused parameters](#unused-parameters)
+        * [Placeholder parameters](#placeholder-parameters)
         * [Attribute parameters](#attribute-parameters)
         * [Passthrough parameters](#passthrough-parameters)
         * [Root parameters](#root-parameters)
