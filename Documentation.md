@@ -163,7 +163,7 @@ __example.xhtml__
 
 Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
 
-#### Unused Parameters<a id="unused-parameters/>
+#### Unused Parameters<a id="unused-parameters"/>
 Unused parameters will be left blank.  The tags that use them will be omitted.
 
 __animal.xml__
