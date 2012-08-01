@@ -20,9 +20,12 @@ or
 
 ### Creating ``-pre`` files<a id="creating-pre-files"/>
 Files that use modest should end with ``-pre`` plus an optional extension.  When they are compiled, the output file will have the same name as the ``-pre`` file, but with the ``-pre`` removed.
+
 For example
+
     index-pre.xhtml
 would become
+
     index.xhtml
  
 ### Previewing Modest Code<a id="previewing-modest-code"/>
