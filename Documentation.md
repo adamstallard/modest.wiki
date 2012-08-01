@@ -102,5 +102,33 @@ Would be rendered as
 _main.xhtml_
 
     ...
-    <p>Hello World.</p>
+    <p class="hello">Hello World.</p>
     ...
+
+The name of the module is added as a class to its root element.  This makes it easy to find in javascript or css.
+
+### Module Parameters<a id="module-parameters"/>
+Parameters can be handled in different ways, always with ``uses`` attribute
+
+#### Simple Parameters<a id="simple-parameters"/>
+The simplest use of a parameter is a straight-forward substitution of tag content with parameter content.
+
+_person.xml_
+
+    <p>A person named <span uses="name"/>.</p>
+
+_example-pre.xhtml_
+
+    ...
+    <person>
+      <name>Bob</name>
+    </person>
+    ...
+
+_example.xhtml_
+
+    ...
+    <p class="person">A person named <span class="name">Bob</span>.</p>
+    ...
+
+The name of the parameter is added as a class to the tag that replaced it.
