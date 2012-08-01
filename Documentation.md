@@ -87,11 +87,11 @@ Modules are xml files with an ``.xml`` extension.  They are included in modest h
 
 The content of the module will be substituted whenever a tag bearing its name is used in modest html.
 
-_hello.xml_
+__hello.xml__
 
     <p>Hello World.</p>
 
-_main-pre.xhtml_
+__main-pre.xhtml__
 
     ...
     <hello/>
@@ -99,7 +99,7 @@ _main-pre.xhtml_
 
 Would be rendered as
 
-_main.xhtml_
+__main.xhtml__
 
     ...
     <p class="hello">Hello World.</p>
@@ -113,11 +113,11 @@ Parameters can be handled in different ways, always with the ``uses`` attribute
 #### Simple Parameters<a id="simple-parameters"/>
 The simplest use of a parameter is a straight-forward substitution of tag content with parameter content.
 
-_person.xml_
+__person.xml__
 
     <p>A person named <span uses="name"/>.</p>
 
-_example-pre.xhtml_
+__example-pre.xhtml__
 
     ...
     <person>
@@ -125,7 +125,7 @@ _example-pre.xhtml_
     </person>
     ...
 
-_example.xhtml_
+__example.xhtml__
 
     ...
     <p class="person">A person named <span class="name">Bob</span>.</p>
@@ -136,14 +136,14 @@ The name of the parameter is added as a class to the tag that replaced it.
 #### Multiple Parameters<a id="multiple-parameters"/>
 The same parameter can be substituted in multiple places.
 
-_person.xml_
+__person.xml__
 
     <div>
       <h1 class="title" uses="name"/>
       <p><span class="description" uses="name"/> is <span uses="age"/> years old.</p>
     </div>
 
-_example-pre.xhtml_
+__example-pre.xhtml__
 
     ...
     <person>
@@ -152,7 +152,7 @@ _example-pre.xhtml_
     </person>
     ...
 
-_example.xhtml_
+__example.xhtml__
 
     ...
     <div class="person">
