@@ -5,6 +5,7 @@
     * [Creating ``-pre`` files](#creating-pre-files)
     * [Previewing modest code](#previewing-modest-code)
         * [Including modules](#including-modules)
+    * [Compiling](#compiling)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
