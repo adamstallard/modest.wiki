@@ -108,7 +108,7 @@ _main.xhtml_
 The name of the module is added as a class to its root element.  This makes it easy to find in javascript or css.
 
 ### Module Parameters<a id="module-parameters"/>
-Parameters can be handled in different ways, always with ``uses`` attribute
+Parameters can be handled in different ways, always with the ``uses`` attribute
 
 #### Simple Parameters<a id="simple-parameters"/>
 The simplest use of a parameter is a straight-forward substitution of tag content with parameter content.
@@ -132,3 +132,33 @@ _example.xhtml_
     ...
 
 The name of the parameter is added as a class to the tag that replaced it.
+
+### Multiple Parameters<a id="multiple-parameters"/>
+The same parameter can be substituted in multiple places.
+
+_person.xml_
+
+    <div>
+      <h1 class="title" uses="name"/>
+      <p><span class="description" uses="name"/> is <span uses="age"/> years old.</p>
+    <div>
+
+_example-pre.xhtml_
+
+    ...
+    <person>
+      <name>Bob</name>
+      <age>24</age>
+    </person>
+    ...
+
+_example.xhtml_
+
+    ...
+    <div class="person">
+      <h1 class="title name">Bob</h1>
+      <p><span class="description name">Bob</span> is <span class="age">24</span> years old.</p>
+    <div>
+    ...
+
+Here, extra classes were added to the module elements to make it easier to find the different instances of "name" after the module is rendered.  (This is optional.)
