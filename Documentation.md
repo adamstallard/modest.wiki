@@ -57,4 +57,4 @@ Alternatively, you can compile one or more directories by typing
 
     modest <directories>
 
-Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``js="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the files can use the modules.
+Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``js="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.
