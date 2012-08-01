@@ -9,7 +9,14 @@
     * [Using modest in javascript](#using-modest-in-javascript)
     * [Command-line options](#command-line-options)
 * [Creating Modules](#creating-modules)
-    * [Module Files](#module-files)
+    * [Module files](#module-files)
+    * [Module parameters](#module-parameters)
+        * [Simple parameters](#simple-parameters)
+        * [Multiple parameters](#multiple-parameters)
+        * [Unused parameters](#unused-parameters)
+        * [Attribute parameters](#attribute-parameters)
+        * [Passthrough parameters](#passthrough-parameters)
+        * [Root parameters](#root-parameters)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
