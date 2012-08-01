@@ -224,7 +224,7 @@ __addAges.js__
     ...
 
 #### Attribute Parameters<a id="attribute-parameters"/>
-Element attributes can receive parameters.
+Attributes of module elements can also receive parameters.
 
 __animal.xml__
 
