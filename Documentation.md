@@ -16,7 +16,7 @@
     cd <directory>
     modest
 or
-``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  After that, modest html files can be previewed by including the "modest-preview.js" script.
+``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  Modest html files can be previewed by including the "modest-preview.js" script.
 
 ### Creating ``-pre`` files<a id="creating-pre-files"/>
 Modest html files should end with ``-pre`` plus an optional extension.  When they are compiled, the output file will have the same name as the ``-pre`` file, but with the ``-pre`` removed.
