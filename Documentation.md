@@ -63,3 +63,4 @@ Alternatively, you can compile one or more directories by typing
 Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``js="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.
 
 ### Using Modest in Javascript<a id="using-modest-in-javascript"/>
+Modest modules are available to any javascript referenced or included in a file that also includes either ``modest-preview.js`` or ``modest.js``.
