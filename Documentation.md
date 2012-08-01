@@ -133,7 +133,7 @@ _example.xhtml_
 
 The name of the parameter is added as a class to the tag that replaced it.
 
-### Multiple Parameters<a id="multiple-parameters"/>
+#### Multiple Parameters<a id="multiple-parameters"/>
 The same parameter can be substituted in multiple places.
 
 _person.xml_
@@ -162,3 +162,57 @@ _example.xhtml_
     ...
 
 Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
+
+#### Unused Parameters<a id="unused-parameters/>
+Unused parameters will be left blank.  The tags that use them will be omitted.
+
+__animal.xml__
+
+    <div>
+      <h1 uses="name"/>
+      <p uses="weight"/>
+    </div>
+
+__example-pre.xhtml__
+
+    ...
+    <animal>
+      <name>Frog</name>
+    </animal>
+    ...
+
+__example.xhtml__
+
+    ...
+    <div class="animal">
+      <h1 class="name">Frog</h1>
+    </div>
+    ...
+
+#### Placeholder Parameters<a id="placeholder-parameters"/>
+Parameters can be left blank (but not omitted) so they can be used a placeholders and filled in later.
+
+__animal.xml__
+
+    <div>
+      <h1 uses="name"/>
+      <p uses="weight"/>
+    </div>
+
+__example-pre.xhtml__
+
+    ...
+    <animal>
+      <name>Frog</name>
+    </animal>
+    ...
+
+__example.xhtml__
+
+    ...
+    <div class="animal">
+      <h1 class="name">Frog</h1>
+    </div>
+    ...
+
+__addAges.js__
