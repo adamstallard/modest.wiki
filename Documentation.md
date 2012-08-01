@@ -7,6 +7,8 @@
         * [Including modules](#including-modules)
     * [Compiling modest code](#compiling-modest-code)
     * [Using modest in javascript](#using-modest-in-javascript)
+    * [Command-line options](#command-line-options)
+* [Creating Modules](#creating-modules)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
@@ -72,4 +74,9 @@ To render a modest module in javascript, use the ``modest.html()`` function.  Fo
 If the module takes parameters, supply them as an object:
 
     var rendered = modest.html('animal',{ name: "Lion", weight: "250 kg (550 lb)" });
+
+### Command-line Options<a id="command-line-options"/>
+To see what options are available to the modest command, type
+
+    modest --help
 
