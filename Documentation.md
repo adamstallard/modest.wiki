@@ -1,19 +1,22 @@
 ## Contents
 * [Installation](#installation)
-* [Preparing a Directory](#preparing-a-directory)
-* [Creating ``-pre`` files](#creating-pre-files)
-* [Previewing Modest Code](#previewing-modest-code)
-    * [Including Modules](#including-modules)
+* [Using Modest](#using-modest)
+    * [Preparing a directory](#preparing-a-directory)
+    * [Creating ``-pre`` files](#creating-pre-files)
+    * [Previewing modest code](#previewing-modest-code)
+        * [Including modules](#including-modules)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
 2. ``npm install -g modest``
 
+## Using Modest
+
 ## Preparing a Directory<a id="preparing-a-directory"/>
     cd <directory>
     modest
 or
-``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" file into that directory.
+``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" file into that directory.  The next step is to create the html files that will use modest.
 
 ## Creating ``-pre`` files<a id="creating-pre-files"/>
 When working with modest, it is conventional to name html files ``<name>-pre.(x)html`` to distinguish them from regular ``.(x)html`` files, which have already been compiled.
