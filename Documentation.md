@@ -164,7 +164,7 @@ __example.xhtml__
 Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
 
 #### Unused Parameters<a id="unused-parameters"/>
-Tags representing unused parameters will be omitted from the output.
+Tags representing unused parameters are omitted from the output.
 
 __animal.xml__
 
@@ -249,4 +249,6 @@ __example.xhtml__
     </div>
     ...
 
-Any number of
+When defining a module, multiple parameters can be used for an element's attributes, and one parameter can be used for its content.  Attribute parameters are of the form ``attribute=parameter``.  The content parameter doesn't have an equals sign.  The content parameter and the attribute parameters are supplied to the same ``uses`` parameter, separated by spaces.
+
+    <input type="checkbox" uses="name=category value=selection description"/>
