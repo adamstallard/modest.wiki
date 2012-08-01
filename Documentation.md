@@ -141,7 +141,7 @@ _person.xml_
     <div>
       <h1 class="title" uses="name"/>
       <p><span class="description" uses="name"/> is <span uses="age"/> years old.</p>
-    <div>
+    </div>
 
 _example-pre.xhtml_
 
@@ -158,7 +158,7 @@ _example.xhtml_
     <div class="person">
       <h1 class="title name">Bob</h1>
       <p><span class="description name">Bob</span> is <span class="age">24</span> years old.</p>
-    <div>
+    </div>
     ...
 
 Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
