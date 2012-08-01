@@ -249,6 +249,8 @@ __example.xhtml__
     </div>
     ...
 
-When defining a module, multiple parameters can be used for an element's attributes, and one parameter can be used for its content.  Attribute parameters are of the form ``attribute=parameter``.  The content parameter is the one parameter that doesn't have an equals sign.  The content parameter and the attribute parameters are supplied to the same ``uses`` parameter, separated by spaces.  For example:
+When defining a module, multiple parameters can be used for an element's attributes, and one parameter can be used for its content.  Attribute parameters are of the form ``attribute=parameter``.  The content parameter is the one parameter that doesn't have an equals sign.  The content parameter and the attribute parameters are supplied to the same ``uses`` parameter, separated by spaces.
+
+For example:
 
     <input type="checkbox" uses="name=category value=selection description"/>
