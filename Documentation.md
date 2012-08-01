@@ -161,4 +161,4 @@ _example.xhtml_
     <div>
     ...
 
-Here, extra classes were added to the module elements to make it easier to find the different instances of "name" after the module is rendered.  (This is optional.)
+Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
