@@ -9,6 +9,7 @@
     * [Using modest in javascript](#using-modest-in-javascript)
     * [Command-line options](#command-line-options)
 * [Creating Modules](#creating-modules)
+    * [Module Files](#module-files)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
