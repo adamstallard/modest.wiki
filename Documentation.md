@@ -111,7 +111,7 @@ The name of the module is added as a class to its root element.  This makes it e
 Parameters can be handled in different ways, always with the ``uses`` attribute
 
 #### Simple Parameters<a id="simple-parameters"/>
-The simplest use of a parameter is a straight-forward substitution of tag content with parameter content.
+The simplest use of a parameter is a straight-forward substitution of element content with parameter content.
 
 __person.xml__
 
@@ -131,7 +131,7 @@ __example.xhtml__
     <p class="person">A person named <span class="name">Bob</span>.</p>
     ...
 
-The name of the parameter is added as a class to the tag that replaced it.
+The name of the parameter is added as a class to the element that replaced it.
 
 #### Multiple Parameters<a id="multiple-parameters"/>
 The same parameter can be substituted in multiple places.
@@ -164,7 +164,7 @@ __example.xhtml__
 Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
 
 #### Unused Parameters<a id="unused-parameters"/>
-Tags representing unused parameters are omitted from the output.
+Elements representing unused parameters are omitted from the output.
 
 __animal.xml__
 
