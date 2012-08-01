@@ -83,4 +83,4 @@ To see what options are available to the modest command, type
 ## Creating Modules<a id="creating-modules"/>
 
 ### Module Files<a id="module-files"/>
-Modules are xml files that are included in modest html files using ``<include></include>`` tags.  The name of the file is supplied within the tags.  Module files must have the ``.xml`` extension, but within the include tags, the ``.xml`` extension is optional.
+Modules are xml files, and must have an ``.xml`` extension.  They are included in modest html files using ``<include></include>`` tags.  (``.xml`` is optional in the include tags.) 
