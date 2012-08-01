@@ -190,7 +190,7 @@ __example.xhtml__
     ...
 
 #### Placeholder Parameters<a id="placeholder-parameters"/>
-Parameters can be left blank (but not omitted) so they can be used a placeholders and filled in later.
+Parameters can be left blank so they can be used a placeholders and filled in later.
 
 __animal.xml__
 
@@ -223,3 +223,30 @@ __addAges.js__
     $('#frog .age').html(frog.age);
     ...
 
+#### Attribute Parameters<a id="attribute-parameters"/>
+Element attributes can receive parameters.
+
+__animal.xml__
+
+    <div>
+      <a uses="name href=url"/>
+    </div>
+
+__example-pre.xhtml__
+
+    ...
+    <animal>
+      <name>Frog</name>
+      <url>"http://en.wikipedia.org/wiki/Frog"</url>
+    </animal>
+    ...
+
+__example.xhtml__
+
+    ...
+    <div class="animal">
+      <a class="name" href="http://en.wikipedia.org/wiki/Frog">Frog</a>
+    </div>
+    ...
+
+Any number of
