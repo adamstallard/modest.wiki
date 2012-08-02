@@ -272,6 +272,7 @@ For example:
 A passthrough parameters make it easy to pass parameters to modules nested in other modules.
 
 __giveInfo.xml__
+````xml
 <div>
   <p>Here is the contact information for <span uses="name"/></p>
   <contact>
@@ -279,5 +280,5 @@ __giveInfo.xml__
     <cell uses="number"/>
   </contact>
 </div>  
-
+````
 __contact.xml__
