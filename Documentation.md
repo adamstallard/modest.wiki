@@ -65,14 +65,14 @@ Modules are included in the head after jquery and modest-preview.js, using ``<in
 
 ### Compiling Modest Code<a id="compiling-modest-code"/>
 When you are ready to deploy your changes, you can compile all the ``-pre`` files in a directory with the ``modest`` command.
-
-    cd <directory>
-    modest
-
+```bash
+cd <directory>
+modest
+```
 Alternatively, you can compile one or more directories by typing
-
-    modest <directories>
-
+```bash
+modest <directories>
+```
 Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``js="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.
 
 ### Using Modest in Javascript<a id="using-modest-in-javascript"/>
