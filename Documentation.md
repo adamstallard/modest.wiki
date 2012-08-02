@@ -111,11 +111,11 @@ __main-pre.xhtml__
 Would be rendered as
 
 __main.xhtml__
-
-    ...
-    <p class="hello">Hello World.</p>
-    ...
-
+```xhtml
+...
+<p class="hello">Hello World.</p>
+...
+```
 The name of the module is added as a class to its root element.  This makes it easy to find in javascript or css.
 
 ### Module Parameters<a id="module-parameters"/>
