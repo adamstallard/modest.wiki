@@ -126,21 +126,21 @@ The simplest use of a parameter is a straight-forward substitution of element co
 
 __person.xml__
 ```xml
-    <p>A person named <span uses="name"/>.</p>
+<p>A person named <span uses="name"/>.</p>
 ```
 __example-pre.xhtml__
 ```html
-    ...
-    <person>
-      <name>Bob</name>
-    </person>
-    ...
+...
+<person>
+  <name>Bob</name>
+</person>
+...
 ```
 __example.xhtml__
 ```html
-    ...
-    <p class="person">A person named <span class="name">Bob</span>.</p>
-    ...
+...
+<p class="person">A person named <span class="name">Bob</span>.</p>
+...
 ```
 The name of the parameter is added as a class to the element that replaced it.
 
@@ -148,120 +148,121 @@ The name of the parameter is added as a class to the element that replaced it.
 The same parameter can be substituted in multiple places.
 
 __person.xml__
-
-    <div>
-      <h1 class="title" uses="name"/>
-      <p><span class="description" uses="name"/> is <span uses="age"/> years old.</p>
-    </div>
-
+```xml
+<div>
+  <h1 class="title" uses="name"/>
+  <p><span class="description" uses="name"/> is <span uses="age"/> years old.</p>
+</div>
+```
 __example-pre.xhtml__
-
-    ...
-    <person>
-      <name>Bob</name>
-      <age>24</age>
-    </person>
-    ...
-
+```html
+...
+<person>
+  <name>Bob</name>
+  <age>24</age>
+</person>
+...
+```
 __example.xhtml__
-
-    ...
-    <div class="person">
-      <h1 class="title name">Bob</h1>
-      <p><span class="description name">Bob</span> is <span class="age">24</span> years old.</p>
-    </div>
-    ...
-
+```html
+...
+<div class="person">
+  <h1 class="title name">Bob</h1>
+  <p><span class="description name">Bob</span> is <span class="age">24</span> years old.</p>
+</div>
+...
+```
 Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
 
 #### Unused Parameters<a id="unused-parameters"/>
 Elements representing unused parameters are omitted from the output.
 
 __animal.xml__
-
-    <div>
-      <h1 uses="name"/>
-      <p uses="weight"/>
-    </div>
-
+```xml
+<div>
+  <h1 uses="name"/>
+  <p uses="weight"/>
+</div>
+```
 __example-pre.xhtml__
-
-    ...
-    <animal>
-      <name>Frog</name>
-    </animal>
-    ...
-
+```html
+...
+<animal>
+  <name>Frog</name>
+</animal>
+...
+```
 __example.xhtml__
-
-    ...
-    <div class="animal">
-      <h1 class="name">Frog</h1>
-    </div>
-    ...
-
+```html
+...
+<div class="animal">
+  <h1 class="name">Frog</h1>
+</div>
+...
+```
 #### Placeholder Parameters<a id="placeholder-parameters"/>
 Parameters can be left blank so they can be used a placeholders and filled in later.
 
 __animal.xml__
-
-    <div>
-      <h1 uses="name"/>
-      <p uses="weight"/>
-    </div>
-
+```xml
+<div>
+  <h1 uses="name"/>
+  <p uses="weight"/>
+</div>
+```
 __example-pre.xhtml__
-
-    ...
-    <animal id="frog">
-      <name>Frog</name>
-      <weight/>
-    </animal>
-    ...
-
+```html
+...
+<animal id="frog">
+  <name>Frog</name>
+  <weight/>
+</animal>
+...
+```
 __example.xhtml__
-
-    ...
-    <div class="animal" id="frog">
-      <h1 class="name">Frog</h1>
-      <p class="weight></p>
-    </div>
-    ...
-
+```html
+...
+<div class="animal" id="frog">
+  <h1 class="name">Frog</h1>
+  <p class="weight></p>
+</div>
+...
+```
 __addWeights.js__
-
-    ...
-    $('#frog .weight').html(frog.weight);
-    ...
-
+```javascript
+...
+$('#frog .weight').html(frog.weight);
+...
+```
 #### Attribute Parameters<a id="attribute-parameters"/>
 Attributes of module elements can also receive parameters.
 
 __animal.xml__
-
-    <div>
-      <a uses="name href=url"/>
-    </div>
-
+```xml
+<div>
+  <a uses="name href=url"/>
+</div>
+```
 __example-pre.xhtml__
-
-    ...
-    <animal>
-      <name>Frog</name>
-      <url>"http://en.wikipedia.org/wiki/Frog"</url>
-    </animal>
-    ...
-
+```html
+...
+<animal>
+  <name>Frog</name>
+  <url>"http://en.wikipedia.org/wiki/Frog"</url>
+</animal>
+...
+```
 __example.xhtml__
-
-    ...
-    <div class="animal">
-      <a class="name" href="http://en.wikipedia.org/wiki/Frog">Frog</a>
-    </div>
-    ...
-
+```html
+...
+<div class="animal">
+  <a class="name" href="http://en.wikipedia.org/wiki/Frog">Frog</a>
+</div>
+...
+```
 When defining a module, multiple parameters can be used for an element's attributes, and one parameter can be used for its content.  Attribute parameters are of the form ``attribute=parameter``.  The content parameter is the one parameter that doesn't have an equals sign.  The content parameter and the attribute parameters are supplied to the same ``uses`` parameter, separated by spaces.
 
 For example:
-
-    <input type="checkbox" uses="name=category value=selection description"/>
+```html
+<input type="checkbox" uses="name=category value=selection description"/>
+```html
