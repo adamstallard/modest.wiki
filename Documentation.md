@@ -269,7 +269,7 @@ For example:
 ```
 
 ### Passthrough Parameters<a id="passthrough-parameters"/>
-A passthrough parameters make it easy to pass parameters to modules nested in other modules.
+Passthrough parameters make it easy to forward parameters to modules nested in other modules.
 
 __giveInfo.xml__
 ```xml
