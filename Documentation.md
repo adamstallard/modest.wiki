@@ -18,6 +18,7 @@
         * [Attribute parameters](#attribute-parameters)
         * [Passthrough parameters](#passthrough-parameters)
         * [Root parameters](#root-parameters)
+    * [Dependent elements](#dependent-elements)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
