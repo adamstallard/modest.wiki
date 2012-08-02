@@ -267,3 +267,17 @@ For example:
 ```html
 <input type="checkbox" uses="name=category value=selection description"/>
 ```
+
+### Passthrough Parameters<a id="passthrough-parameters"/>
+A passthrough parameters make it easy to pass parameters to modules nested in other modules.
+
+__giveInfo.xml__
+<div>
+  <p>Here is the contact information for <span uses="name"/></p>
+  <contact>
+    <name uses="name"/>
+    <cell uses="number"/>
+  </contact>
+</div>  
+
+__contact.xml__
