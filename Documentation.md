@@ -271,7 +271,7 @@ For example:
 ### Passthrough Parameters<a id="passthrough-parameters"/>
 Passthrough parameters make it easy to forward parameters to modules nested in other modules.
 
-__giveInfo.xml__
+__infoForm.xml__
 ```xml
 <div>
   <p>Here is the contact information for <span uses="name"/></p>
