@@ -103,7 +103,7 @@ __hello.xml__
 <p>Hello World.</p>
 ```
 __main-pre.xhtml__
-```xhtml
+```html
 ...
 <hello/>
 ...
@@ -111,7 +111,7 @@ __main-pre.xhtml__
 Would be rendered as
 
 __main.xhtml__
-```xhtml
+```html
 ...
 <p class="hello">Hello World.</p>
 ...
@@ -125,23 +125,23 @@ Parameters can be handled in different ways, always with the ``uses`` attribute
 The simplest use of a parameter is a straight-forward substitution of element content with parameter content.
 
 __person.xml__
-
+```xml
     <p>A person named <span uses="name"/>.</p>
-
+```
 __example-pre.xhtml__
-
+```html
     ...
     <person>
       <name>Bob</name>
     </person>
     ...
-
+```
 __example.xhtml__
-
+```html
     ...
     <p class="person">A person named <span class="name">Bob</span>.</p>
     ...
-
+```
 The name of the parameter is added as a class to the element that replaced it.
 
 #### Multiple Parameters<a id="multiple-parameters"/>
