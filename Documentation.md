@@ -232,7 +232,7 @@ __example.xhtml__
 __addWeights.js__
 ```javascript
 ...
-$('#frog .weight').html(frog.weight);
+$('#frog .weight').html(animals['frog'].weight);
 ...
 ```
 #### Attribute Parameters<a id="attribute-parameters"/>
