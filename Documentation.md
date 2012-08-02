@@ -84,24 +84,23 @@ var rendered = modest.html('animal');
 ```
 If the module takes parameters, supply them as an object:
 ```javascript
-var rendered = modest.html('animal',{ name: "Lion", weight: "250 kg (550 lb)" });
+var rendered = modest.html('animal', { name: "Lion", weight: "250 kg (550 lb)" });
 ```
 ### Command-line Options<a id="command-line-options"/>
 To see what options are available to the modest command, type
-
-    modest --help
-
+```bash
+modest --help
+```
 ## Creating Modules<a id="creating-modules"/>
 
 ### Module Files<a id="module-files"/>
 Modules are xml files with an ``.xml`` extension.  They are included in modest html files using ``<include></include>`` tags.  (The ``.xml`` extension is optional in the include tags.)  If they are in a different location than the html file, specify the relative location with the ``path`` attribute.
 
 The content of the module will be substituted whenever a tag bearing its name is used in modest html.
-
 __hello.xml__
-
-    <p>Hello World.</p>
-
+```xml
+<p>Hello World.</p>
+```
 __main-pre.xhtml__
 
     ...
