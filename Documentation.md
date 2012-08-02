@@ -265,4 +265,4 @@ When defining a module, multiple parameters can be used for an element's attribu
 For example:
 ```html
 <input type="checkbox" uses="name=category value=selection description"/>
-```html
+```
