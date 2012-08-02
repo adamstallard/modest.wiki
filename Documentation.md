@@ -21,10 +21,8 @@
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
-2. Install modest
-```bash
-npm install -g modest
-```
+2. Install modest ``npm install -g modest``
+
 ## Using Modest<a id="using-modest"/>
 
 ### Preparing a Directory<a id="preparing-a-directory"/>
