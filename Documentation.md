@@ -26,8 +26,10 @@
 ## Using Modest<a id="using-modest"/>
 
 ### Preparing a Directory<a id="preparing-a-directory"/>
-    cd <directory>
-    modest
+```bash
+cd <directory>
+modest
+```
 or
 ``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  Modest html files can be previewed by including the "modest-preview.js" script in the head.
 
