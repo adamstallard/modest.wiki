@@ -284,3 +284,20 @@ __infoForm.xml__
 </div>  
 ```
 __contact.xml__
+```xml
+<div>
+  <p>Name: <span uses="name"/></p>
+  <p>Cell: <span uses="cell"/></p>
+</div>
+__example.xhtml__
+```html
+...
+<infoForm>
+  <name>Jim Bob</name>
+  <number>123-456-7890</number>
+</infoForm>
+...
+
+## Tips<a id="tips"/>
+  
+  ### Module Comments<a id="module-comments"/>
