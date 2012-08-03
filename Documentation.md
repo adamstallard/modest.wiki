@@ -313,6 +313,8 @@ __example.xhtml__
 </div> 
 ...
 ```
+The replaced element receives a class from each parameter it passes through.
+
 #### Root Parameters<a id="root-parameters"/>
 Parameters can be applied to the root element of a module
 
