@@ -22,7 +22,7 @@
         * [Plus parameters](#plus-parameters)
         * [Minus parameters](#minus-parameters)
     * [Module comments](#module-comments)
-        * [Parameter Declarations](#parameter-declarations)
+        * [Parameter declarations](#parameter-declarations)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
