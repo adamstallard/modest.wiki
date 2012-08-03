@@ -306,7 +306,7 @@ __example.xhtml__
 ...
 <div class="infoForm">
   <p>Here is the contact information for <span class="name">Jim Bob</span></p>
-  <div>
+  <div class="contact">
     <p>Name: <span class="name">Jim Bob<span/></p>
     <p>Cell: <span uses="cell number">123-456-7890</span></p>
   </div>
