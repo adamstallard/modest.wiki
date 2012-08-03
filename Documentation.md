@@ -308,7 +308,7 @@ __example.xhtml__
   <p>Here is the contact information for <span class="name">Jim Bob</span></p>
   <div class="contact">
     <p>Name: <span class="name">Jim Bob<span/></p>
-    <p>Cell: <span uses="cell number">123-456-7890</span></p>
+    <p>Cell: <span class="cell number">123-456-7890</span></p>
   </div>
 </div> 
 ...
