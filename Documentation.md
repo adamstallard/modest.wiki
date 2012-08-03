@@ -23,6 +23,7 @@
         * [Minus parameters](#minus-parameters)
     * [Module comments](#module-comments)
         * [Declaring parameters](#declaring-parameters)
+
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
 2. Install modest ``npm install -g modest``
