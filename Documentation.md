@@ -291,6 +291,7 @@ __contact.xml__
   <p>Name: <span uses="name"/></p>
   <p>Cell: <span uses="cell"/></p>
 </div>
+```
 __example.xhtml__
 ```html
 ...
