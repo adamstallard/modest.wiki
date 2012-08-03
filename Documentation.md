@@ -338,7 +338,7 @@ __example.xhtml
 In this case, both the module name and the parameter name are added as classes to the replacement element.
 
 ### Dependent Elements<a id="dependent-elements"/>
-Module elements can be set to display depending on the existence of a parameter.
+Module elements can be displayed depending on the existence of a parameter.
 
 #### Plus Parameters<a id="plus-parameters"/>
 A plus parameter causes an element to be displayed only if that parameter is supplied.
