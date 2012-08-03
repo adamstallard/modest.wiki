@@ -292,7 +292,7 @@ __contact.xml__
   <p>Cell: <span uses="cell"/></p>
 </div>
 ```
-__example.xhtml__
+__example-pre.xhtml__
 ```html
 ...
 <infoForm>
@@ -301,6 +301,18 @@ __example.xhtml__
 </infoForm>
 ...
 ```
+__example.xhtml__
+```html
+...
+<div class="infoForm">
+  <p>Here is the contact information for <span class="name">Jim Bob</span></p>
+  <div>
+    <p>Name: <span class="name">Jim Bob<span/></p>
+    <p>Cell: <span uses="cell number">123-456-7890</span></p>
+  </div>
+</div> 
+...
+``` 
 ### Module Comments<a id="module-comments"/>
 Text preceding the root element in a module is ignored, and can be used for comments.  A ``<comment>`` (or any other) tag with the "uses" attribute set to "+" is also ignored.  Any tags or text after the root element are ignored.
 
