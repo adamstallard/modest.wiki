@@ -316,33 +316,50 @@ __example.xhtml__
 #### Root Parameters<a id="root-parameters"/>
 Parameters can be applied to the root element of a module
 
-__hlink.xml__
+__myLink.xml__
 ```xml
 <a uses="display href=url"/>
 ```
 __example-pre.xhtml__
 ```html
 ...
-<hlink>
+<myLink>
   <display>go here</display>
   <url>http://some_rad-site.com</url>
-</hlink>
+</myLink>
 ...
 ```
 __example.xhtml
 ```html
 ...
-<a class="hlink display" href="http://some_rad-site.com">go here</a>
+<a class="myLink display" href="http://some_rad-site.com">go here</a>
 ...
 ```
 In this case, both the module name and the parameter name are added as classes to the replacement element.
 
 ### Dependent Elements<a id="dependent-elements"/>
+Module elements can be set to display depending on the existence of a parameter.
 
 #### Plus Parameters<a id="plus-parameters"/>
+A plus parameter causes an element to be displayed only if that parameter is supplied.
 
+__contact.xml__
+```xml
+<div>
+  <p>Name: <span uses="name"/></p>
+  <p uses="+cell">Cell: <span uses="cell"/></p>
+</div>
+```
 #### Minus Parameters<a id="minus-parameters"/>
+A minus parameter causes an element to be displayed only if that parameter is not supplied.
 
+__animal.xml__
+```xml
+<div>
+  <h1 uses="name"/>
+  <p>Weight: <span uses="weight"/><span uses="-weight">unknown</span></p>
+</div>
+```
 ### Module Comments<a id="module-comments"/>
 Text preceding the root element in a module is ignored, and can be used for comments.  A ``<comment>`` (or any other) tag with the "uses" attribute set to "+" is also ignored.  Any tags or text after the root element are ignored.
 
