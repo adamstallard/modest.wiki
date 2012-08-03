@@ -22,7 +22,7 @@
         * [Plus parameters](#plus-parameters)
         * [Minus parameters](#minus-parameters)
     * [Module comments](#module-comments)
-        * [Declaring parameters](#declaring-parameters)
+        * [Parameter Declarations](#parameter-declarations)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
@@ -386,7 +386,7 @@ __example.xhtml__
 </div>
 ...
 ```
-#### Declaring Parameters<a id="declaring-parameters"/>
+#### Parameter Declarations<a id="parameter-declarations"/>
 Parameters can be declared in the comment section.  This makes it easier to see right away what parameters a module takes.
 
 __animal.xml__
