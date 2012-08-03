@@ -311,7 +311,7 @@ this is a comment
 </div>
 <span>ignore me.</span>
 ```
-#### Declaring Parameters
+#### Declaring Parameters<a id="declaring-parameters"/>
 Parameters can be declared in the comment section to make it easier for those using the module.
 __animal.xml__
 ```xml
@@ -320,4 +320,4 @@ uses: name, url
   <a uses="name href=url"/>
 </span>
 ```
-This makes it easier to see right away what parameters can be supplied to the module.
+This makes it easy to see right away what parameters a module takes.
