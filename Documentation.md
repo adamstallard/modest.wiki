@@ -387,7 +387,7 @@ __example.xhtml__
 ...
 ```
 #### Parameter Declarations<a id="parameter-declarations"/>
-Parameters can be declared in the comment section.  This makes it easier to see right away what parameters a module takes.
+Parameters can be declared in the comment section.  This makes it easier to see what parameters a module takes.
 
 __animal.xml__
 ```xml
