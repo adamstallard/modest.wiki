@@ -21,6 +21,7 @@
     * [Dependent elements](#dependent-elements)
         * [Plus parameters](#plus-parameters)
         * [Minus parameters](#minus-parameters)
+    * [Module comments](#module-comments)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
@@ -297,7 +298,5 @@ __example.xhtml__
   <number>123-456-7890</number>
 </infoForm>
 ...
-
-## Tips<a id="tips"/>
-  
-  ### Module Comments<a id="module-comments"/>
+```
+### Module Comments<a id="module-comments"/>
