@@ -312,7 +312,8 @@ __example.xhtml__
   </div>
 </div> 
 ...
-``` 
+```
+
 ### Module Comments<a id="module-comments"/>
 Text preceding the root element in a module is ignored, and can be used for comments.  A ``<comment>`` (or any other) tag with the "uses" attribute set to "+" is also ignored.  Any tags or text after the root element are ignored.
 
