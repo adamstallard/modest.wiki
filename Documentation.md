@@ -272,7 +272,7 @@ For example:
 <input type="checkbox" uses="name=category value=selection description"/>
 ```
 
-### Passthrough Parameters<a id="passthrough-parameters"/>
+#### Passthrough Parameters<a id="passthrough-parameters"/>
 Passthrough parameters make it easy to forward parameters to nested modules.
 
 __infoForm.xml__
@@ -313,8 +313,29 @@ __example.xhtml__
 </div> 
 ...
 ```
-
 #### Root Parameters<a id="root-parameters"/>
+Parameters can be applied to the root element of a module
+
+__hlink.xml__
+```xml
+<a uses="display href=url"/>
+```
+__example-pre.xhtml__
+```html
+...
+<hlink>
+  <display>go here</display>
+  <url>http://some_rad-site.com</url>
+</hlink>
+...
+```
+__example.xhtml
+```html
+...
+<a class="hlink display" href="http://some_rad-site.com">go here</a>
+...
+```
+In this case, both the module name and the parameter name are added as classes to the replacement element.
 
 ### Dependent Elements<a id="dependent-elements"/>
 
