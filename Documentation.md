@@ -309,7 +309,7 @@ this is a comment
 <comment uses="+">Another comment</comment>
 </div>
 <span>ignore me.</span>
-
+```
 #### Declaring Parameters
 Parameters can be declared in the comment section to make it easier for those using the module.
 __animal.xml__
