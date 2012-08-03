@@ -303,14 +303,28 @@ __example.xhtml__
 ### Module Comments<a id="module-comments"/>
 Text preceding the root element in a module is ignored, and can be used for comments.  A ``<comment>`` (or any other) tag with the "uses" attribute set to "+" is also ignored.  Any tags or text after the root element are ignored.
 
-__test.xml__
+__commentTest.xml__
 ```xml
 this is a comment
 <div id="rootElement"/>
-<p>test</p>
-<comment uses="+">Another comment</comment>
+  <p>test</p>
+  <comment uses="+">Another comment</comment>
 </div>
 <span>ignore me.</span>
+```
+__example-pre.xhtml__
+```html
+...
+<commentTest/>
+...
+```
+__example.xhtml__
+```html
+...
+<div id="rootElement" class="commentTest>
+  <p>test</p>
+</div>
+...
 ```
 #### Declaring Parameters<a id="declaring-parameters"/>
 Parameters can be declared in the comment section to make it easier for those using the module.
