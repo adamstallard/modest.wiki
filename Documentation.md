@@ -22,7 +22,7 @@
         * [Plus parameters](#plus-parameters)
         * [Minus parameters](#minus-parameters)
     * [Module comments](#module-comments)
-
+        * [Declaring parameters](#declaring-parameters)
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
 2. Install modest ``npm install -g modest``
@@ -300,3 +300,23 @@ __example.xhtml__
 ...
 ```
 ### Module Comments<a id="module-comments"/>
+Text preceding the root element in a module is ignored, and can be used for comments.  A ``<comment>`` (or any other) tag with the "uses" attribute set to "+" is also ignored.  Any tags or text after the root element are ignored.
+```xml
+__test.xml__
+this is a comment
+<div id="rootElement"/>
+<p>test</p>
+<comment uses="+">Another comment</comment>
+</div>
+<span>ignore me.</span>
+
+#### Declaring Parameters
+Parameters can be declared in the comment section to make it easier for those using the module.
+__animal.xml__
+```xml
+uses: name, url
+<span>
+  <a uses="name href=url"/>
+</span>
+```
+This makes it easier to see right away what parameters can be supplied to the module.
