@@ -329,7 +329,7 @@ __example-pre.xhtml__
 </myLink>
 ...
 ```
-__example.xhtml
+__example.xhtml__
 ```html
 ...
 <a class="myLink display" href="http://some_rad-site.com">go here</a>
