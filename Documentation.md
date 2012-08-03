@@ -335,7 +335,7 @@ __example.xhtml
 <a class="myLink display" href="http://some_rad-site.com">go here</a>
 ...
 ```
-In this case, both the module name and the parameter name are added as classes to the replacement element.
+In this case, both the module name and the parameter name are added as classes to the replaced element.
 
 ### Dependent Elements<a id="dependent-elements"/>
 Module elements can be displayed depending on the existence of a parameter.
