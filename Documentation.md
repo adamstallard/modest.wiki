@@ -482,9 +482,6 @@ var cow = {
 
 $(document.body).append(modest.render('animal',cow));
 ```
-```dos
-modest
-```
 __example.xhtml__
 ```html
 <html xmlns="http://www.w3.org/1999/xhtml">
