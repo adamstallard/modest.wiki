@@ -1,6 +1,6 @@
 ## Contents
 * [Installation](#installation)
-* [Using Modest](#using-modest)
+* [Basic Modest](#basic-modest)
     * [Preparing a directory](#preparing-a-directory)
     * [Creating ``-pre`` files](#creating-pre-files)
     * [Previewing modest code](#previewing-modest-code)
@@ -30,7 +30,7 @@
 1. [Install node.js](http://nodejs.org/#download)
 2. Install modest ``npm install -g modest``
 
-## Using Modest<a id="using-modest"/>
+## Basic Modest<a id="basic-modest"/>
 
 ### Preparing a Directory<a id="preparing-a-directory"/>
 ```bash
