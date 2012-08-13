@@ -7,6 +7,10 @@
         * [Including modules](#including-modules)
     * [Compiling modest code](#compiling-modest-code)
     * [Using modest in javascript](#using-modest-in-javascript)
+        * [Functions](#functions)
+             * [``render``](#render)
+             * [``data``](#data)
+             * [``remoteData``](#remoteData)
     * [Command-line options](#command-line-options)
 * [Creating Modules](#creating-modules)
     * [Module files](#module-files)
@@ -88,6 +92,9 @@ Compiling a directory will create a javascript file called ``modest.js`` that in
 ### Using Modest in Javascript<a id="using-modest-in-javascript"/>
 Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  In a ``-pre`` file, all modules are available.  In a compiled file, only modules that were marked with ``client=true`` are available.
 
+#### Functions<a id="functions"/>
+
+##### ``render``<a id="render"/>
 To render a modest module in javascript, use the ``modest.render()`` function.  For example:
 ```javascript
 var out = modest.render('animal');
@@ -96,13 +103,15 @@ If the module takes parameters, supply them as an object:
 ```javascript
 var out = modest.render('animal', { name: "Lion", weight: "250 kg (550 lb)" });
 ```
-To load local data, use ``modest.localData()``
+##### ``data``<a id="data"/>
+To load local data, use ``modest.data()``
 ```javascript
-var out = modest.render('animal', modest.localData('cow.json'));
+var out = modest.render('animal', modest.data('cow.json'));
 ```
 ``modest.localData()`` will use node.js or jquery, depending on whether it is run on the client or the server.
 
-To load remote data, use ``modest.remoteData()``.
+##### ``remoteData``
+To load remote data, use ``modest.remoteData(_url_)``.
 
 ### Command-line Options<a id="command-line-options"/>
 To see what options are available to the modest command, type
