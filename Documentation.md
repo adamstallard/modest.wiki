@@ -8,7 +8,7 @@
     * [Compiling modest code](#compiling-modest-code)
     * [Using modest in javascript](#using-modest-in-javascript)
     * [Command-line options](#command-line-options)
-* [Creating Modules](#creating-modules)
+* [Modules](#modules)
     * [Module files](#module-files)
     * [Module parameters](#module-parameters)
         * [Simple parameters](#simple-parameters)
@@ -106,7 +106,7 @@ To see what options are available to the modest command, type
 ```bash
 modest --help
 ```
-## Creating Modules<a id="creating-modules"/>
+## Modules<a id="modules"/>
 
 ### Module Files<a id="module-files"/>
 Modules are xml files with an ``.xml`` extension.  They are included in modest html files using ``<include></include>`` tags.  (The ``.xml`` extension is optional in the include tags.)  If they are in a different location than the html file, specify the relative location with the ``path`` attribute.
