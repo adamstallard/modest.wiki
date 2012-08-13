@@ -27,7 +27,7 @@
     * [Html tags](#html-tags)
     * [The ``data`` attribute](#the-data-attribute)
     * [The ``remotedata`` attribute](#the-remotedata-attribute)
-* [Compiling Server-Side Javascript](#compiling-server-side-javascript)
+* [Server-Side Javascript](#compiling-server-side-javascript)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
@@ -445,11 +445,55 @@ __example-pre.xhtml__
 ```html
 <person data="bob.json"/>
 ```
-would result in the same output as the [html tags](#html-tags) example.
+would result in the same output as the [html tags](#html-tags) example above.
 
 ### The ``remotedata`` attribute<a id="the-remotedata-attribute"/>
 The ``remotedata`` attribute is used for loading data from a remote url.
 ```html
 <person remotedata="http://dataserver/person/bob"/>
 ```
-## Compiling Server-Side Javascript<a id="compiling-server-side-javascript"/>
+## Server-Side Javascript<a id="server-side-javascript"/>
+Javascript can be marked to run on the server-side by setting the ``server`` attribute to ``true`` in the ``<script></script>`` tag.  When the ``modest`` command is run, the javascript will be executed and its script tag will be removed.
+
+__example-pre.xhtml__
+```html
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <include>animal</include>
+  </head>
+  <body>
+    <script src="addCow.js" server="true"></script>
+  </body>
+</html>
+```
+__animal.xml__
+```xml
+uses: name, url
+<div>
+  <a uses="name href=url"/>
+</div>
+```
+__addCow.js__
+```javascript
+var cow = {
+  "name" : "cow",
+  "url" : "http://en.wikipedia.org/wiki/Cattle"
+};
+
+$(document.body).append(modest.render('animal',cow));
+```
+```dos
+modest
+```
+__example.xhtml__
+```html
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+  </head>
+  <body>
+    <div class="animal">
+      <a class="name" href="http://en.wikipedia.org/wiki/Cattle">cow</a>
+    </div>
+  </body>
+</html>
+```
