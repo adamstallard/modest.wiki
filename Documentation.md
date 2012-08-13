@@ -430,7 +430,8 @@ This is the method that is used in the [Module Parameters](#module-parameters) e
 The parameters are supplied with html elements nested in the module element.
 
 ### The ``data`` attribute<a id="the-data-attribute"/>
-The ``data`` attribute gets the parameters from a local file.
+The ``data`` attribute gets the parameters from a local file. For example,
+
 __bob.json__
 ```json
 { 
