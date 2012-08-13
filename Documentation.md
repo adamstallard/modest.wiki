@@ -413,8 +413,11 @@ uses: name, url
 </span>
 ```
 ## Loading Data<a id="loading-data"/>
-_loading data in javascript is described in [Using Modest in Javascript](#using-modest-in-javascript).
+_loading data in javascript is described in [Using Modest in Javascript](#using-modest-in-javascript)_.
 
-Awesome.
+The methods for loading data into a template are listed below in order of preference.  If data from two methods conflict, the more-preferred method will override the less-preferred method.
+* html tags
+* the ``data`` attribute
+* the ``remotedata`` attribute
 
 ## Compiling Server-Side Javascript<a id="compiling-server-side-javascript"/>
