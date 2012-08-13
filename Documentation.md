@@ -413,11 +413,37 @@ uses: name, url
 </span>
 ```
 ## Loading Data<a id="loading-data"/>
-_loading data in javascript is described in [Using Modest in Javascript](#using-modest-in-javascript)_.
+_Loading data from javascript is described in [Using Modest in Javascript](#using-modest-in-javascript)_.
 
 The methods for loading data into a template are listed below in order of preference.  If data from two methods conflict, the more-preferred method will override the less-preferred method.
 * html tags
 * the ``data`` attribute
 * the ``remotedata`` attribute
+
+### html tags<a id="html-tags"/>
+This is the method that is used in the [Module Parameters](#module-parameters) examples.
+```html
+<person>
+  <name>Bob</name>
+</person>
+```
+The parameters are supplied with html elements nested in the module element.
+
+### The ``data`` attribute<a id="the-data-attribute"/>
+The ``data`` attribute gets the parameters from a local file.
+__bob.json__
+```json
+{ 
+  "name" : "Bob"
+}
+```
+__example-pre.xhtml__
+```html
+<person data="bob.json"/>
+```
+would result in the same output as the [html tags](#html-tags) example.
+
+### The ``remotedata`` attribute<a id="the-remotedata-attribute"/>
+
 
 ## Compiling Server-Side Javascript<a id="compiling-server-side-javascript"/>
