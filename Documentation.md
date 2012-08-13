@@ -94,7 +94,7 @@ Modest modules and the ``modest`` class with its functions are available to any 
 
 #### Functions<a id="functions"/>
 
-##### ``render``<a id="render"/>
+#### ``render``<a id="render"/>
 To render a modest module in javascript, use the ``modest.render()`` function.
 ```javascript
 var out = modest.render('animal');
@@ -103,14 +103,14 @@ If the module takes parameters, supply them as an object.
 ```javascript
 var out = modest.render('animal', { name: "Lion", weight: "250 kg (550 lb)" });
 ```
-##### ``data``<a id="data"/>
+#### ``data``<a id="data"/>
 To load local data, use ``modest.data()``.
 ```javascript
 var out = modest.render('animal', modest.data('cow.json'));
 ```
 ``modest.localData()`` will use node.js or jquery, depending on whether it is run on the client or the server.
 
-##### ``remoteData``
+#### ``remoteData``
 To load remote data, use ``modest.remoteData(_url_)``.
 
 ### Command-line Options<a id="command-line-options"/>
