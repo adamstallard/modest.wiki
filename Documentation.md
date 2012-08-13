@@ -412,3 +412,9 @@ uses: name, url
   <a uses="name href=url"/>
 </span>
 ```
+## Loading Data<a id="loading-data"/>
+_loading data in javascript is described in [Using Modest in Javascript](#using-modest-in-javascript).
+
+Awesome.
+
+## Compiling Server-Side Javascript<a id="compiling-server-side-javascript"/>
