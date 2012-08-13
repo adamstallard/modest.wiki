@@ -23,6 +23,8 @@
         * [Minus parameters](#minus-parameters)
     * [Module comments](#module-comments)
         * [Parameter declarations](#parameter-declarations)
+* [Loading Data](#loading-data)
+* [Compiling Server-Side Javascript](#compiling-server-side-javascript)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
