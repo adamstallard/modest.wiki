@@ -109,7 +109,7 @@ modest --help
 ### Module Files<a id="module-files"/>
 Modules are xml files with an ``.xml`` extension.  They are included in modest html files using ``<include></include>`` tags.  (The ``.xml`` extension is optional in the include tags.)  If they are in a different location than the html file, specify the relative location with the ``path`` attribute.
 
-The content of the module will be substituted whenever a tag bearing its name is used in modest html.
+The content of the module will be substituted whenever a tag with its name is used in modest html.
 
 __hello.xml__
 ```xml
