@@ -91,11 +91,11 @@ If the module takes parameters, supply them as an object:
 ```javascript
 var out = modest.render('animal', { name: "Lion", weight: "250 kg (550 lb)" });
 ```
-To load local data, use modest.localData()
+To load local data, use ``modest.localData()``
 ```javascript
 var out = modest.render('animal', modest.localData('cow.json'));
 ```
-The function will use node.js or jquery to get the data, depending on whether it is run on the client or the server. To load remote data, use ``modest.remoteData()``.
+``modest.localData()`` will use node.js or jquery, depending on whether it is run on the client or the server. To load remote data, use ``modest.remoteData()``.
 
 ### Command-line Options<a id="command-line-options"/>
 To see what options are available to the modest command, type
