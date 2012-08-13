@@ -90,7 +90,7 @@ modest <directories>
 Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.
 
 ### Using Modest in Javascript<a id="using-modest-in-javascript"/>
-Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  In a ``-pre`` file, all modules are available.  In a compiled file, only modules that were marked with ``client=true`` are available.
+Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  They are also available to any [server-side javascript](#server-side-javascript).  In a ``-pre`` file, all modules are available.  In a compiled file, only modules that were marked with ``client=true`` are available.
 
 #### Functions<a id="functions"/>
 
