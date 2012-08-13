@@ -424,7 +424,7 @@ The methods for loading data into a template are listed below in order of prefer
 * the ``remotedata`` attribute
 
 ### Html tags<a id="html-tags"/>
-This is the method that is used in the [Module Parameters](#module-parameters) examples.
+This is the method used in the [Module Parameters](#module-parameters) examples.
 ```html
 <person>
   <name>Bob</name>
