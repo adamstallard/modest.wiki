@@ -215,7 +215,7 @@ __example.xhtml__
 </div>
 ...
 ```
-See [dependent parameters](#dependent-parameters).
+See [dependent elements](#dependent-elements).
 
 #### Placeholder Parameters<a id="placeholder-parameters"/>
 Parameters can be left blank so they can be used a placeholders and filled in later.
@@ -251,7 +251,7 @@ __addWeights.js__
 $('#frog .weight').html(animals['frog'].weight);
 ...
 ```
-See [dependent parameters](#dependent-parameters).
+See [Dependent Elements](#dependent-elements).
 
 #### Attribute Parameters<a id="attribute-parameters"/>
 Attributes of module elements can also receive parameters.
