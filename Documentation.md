@@ -66,7 +66,7 @@ The file can be loaded in a browser, or ide preview window, and it will display 
 * _Modest-preview.js depends on jquery, so it must be included first._
 
 #### Including modules<a id="including-modules"/>
-Modules are included in the head after jquery and modest-preview.js, using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``js="true"`` optionally indicates that this module will be used in javascript code.  (See [Using modest in javascript](#using-modest-in-javascript).)
+Modules are included in the head after jquery and modest-preview.js, using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``js="true"`` optionally indicates that this module will be used in client-side javascript code.  (See [Using modest in javascript](#using-modest-in-javascript).)
 
 ### Compiling Modest Code<a id="compiling-modest-code"/>
 When you are ready to deploy your changes, you can compile all the ``-pre`` files in a directory with the ``modest`` command.
