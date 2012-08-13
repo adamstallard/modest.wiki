@@ -24,6 +24,9 @@
     * [Module comments](#module-comments)
         * [Parameter declarations](#parameter-declarations)
 * [Loading Data](#loading-data)
+    * [Html tags](#html-tags)
+    * [The ``data`` attribute](#the-data-attribute)
+    * [The ``remotedata`` attribute](#the-remotedata-attribute)
 * [Compiling Server-Side Javascript](#compiling-server-side-javascript)
 
 ## Installation<a id="installation"/>
@@ -427,7 +430,7 @@ This is the method that is used in the [Module Parameters](#module-parameters) e
   <name>Bob</name>
 </person>
 ```
-The parameters are supplied with html elements nested in the module element.
+The parameters are supplied by html elements nested in the module element.
 
 ### The ``data`` attribute<a id="the-data-attribute"/>
 The ``data`` attribute gets the parameters from a local file. For example,
