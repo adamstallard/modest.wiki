@@ -215,7 +215,7 @@ __example.xhtml__
 </div>
 ...
 ```
-See [dependent elements](#dependent-elements).
+See [Dependent Elements](#dependent-elements).
 
 #### Placeholder Parameters<a id="placeholder-parameters"/>
 Parameters can be left blank so they can be used a placeholders and filled in later.
