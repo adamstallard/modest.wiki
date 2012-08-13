@@ -27,7 +27,7 @@
     * [Html tags](#html-tags)
     * [The ``data`` attribute](#the-data-attribute)
     * [The ``remotedata`` attribute](#the-remotedata-attribute)
-* [Server-Side Javascript](#compiling-server-side-javascript)
+* [Server-Side Javascript](#server-side-javascript)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
