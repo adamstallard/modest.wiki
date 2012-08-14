@@ -32,7 +32,6 @@
     * [The ``data`` attribute](#the-data-attribute)
     * [The ``remotedata`` attribute](#the-remotedata-attribute)
 * [Server-Side Javascript](#server-side-javascript)
-* [Examples](https://github.com/sweedl/modest/wiki/Examples)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
