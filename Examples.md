@@ -8,6 +8,7 @@ __lorem.xml__
 ```
 __example-pre.xhtml__
 ```html
+...
 <head>
   <include>lorem</include>
 </head>
