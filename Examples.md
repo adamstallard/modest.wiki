@@ -6,9 +6,13 @@ __lorem.xml__
 ```xml
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent euismod ultrices ante, ac laoreet nulla vestibulum adipiscing. Nam quis justo in augue auctor imperdiet. Curabitur aliquet orci sit amet est posuere consectetur.</p>
 ```
-__example.xhtml__
+__example-pre.xhtml__
 ```xhtml
 ...
 <lorem/>
 ...
+```
+__example.xhtml__
+```xhtml
+<p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent euismod ultrices ante, ac laoreet nulla vestibulum adipiscing. Nam quis justo in augue auctor imperdiet. Curabitur aliquet orci sit amet est posuere consectetur.</p>
 ```
