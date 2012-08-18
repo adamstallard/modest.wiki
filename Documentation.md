@@ -92,7 +92,7 @@ Compiling a directory will create a javascript file called ``modest.js`` that in
 
 #### Dummy Elements<a id="dummy-elements"/>
 
-An element marked with the attribute ``dummy="true"`` will be included in previews, but excluded from compiles.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
+An element marked with the attribute ``dummy="true"`` will be included in previews, but excluded from compilation.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
 
 __example-pre.xhtml__
 ```html
