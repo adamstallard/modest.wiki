@@ -1,6 +1,6 @@
 ## Contents
 * [Lorem](#lorem)
-* [MainPage/ForumPage](#mainpage-forumpage)
+* [MainPage - ForumPage](#mainpage-forumpage)
 
 ## Lorem<a id="lorem"/>
 __lorem.xml__
