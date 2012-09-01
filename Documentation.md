@@ -325,7 +325,7 @@ For example:
 ```
 
 #### Passthrough Parameters<a id="passthrough-parameters"/>
-Passthrough parameters make it easy to forward parameters to nested modules.
+Passthrough parameters make it easy to forward parameters to inner modules.
 
 __infoForm.xml__
 ```xml
@@ -465,7 +465,7 @@ This is the method used in the [Module Parameters](#module-parameters) examples.
   <name>Bob</name>
 </person>
 ```
-The parameters are supplied by html elements nested in the module element.
+The parameters are supplied by html tags inside the module element.
 
 ### The ``data`` attribute<a id="the-data-attribute"/>
 The ``data`` attribute gets the parameters from a local file. For example,
