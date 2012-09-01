@@ -65,7 +65,8 @@ __forumPage.html__
 <html>
   <head>
     <include>myBody</include>
-    <include>
+    <include>thread</include>
+    <include>post</include>
   </head>
   <myBody>
     <content>
