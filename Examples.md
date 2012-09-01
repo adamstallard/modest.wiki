@@ -1,6 +1,6 @@
 ## Contents
 * [Lorem](#lorem)
-* [Root/Forum](#root-forum)
+* [MainPage/ForumPage](#mainpage-forumpage)
 
 ## Lorem<a id="lorem"/>
 __lorem.xml__
@@ -23,7 +23,7 @@ __example.xhtml__
 <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent euismod ultrices ante, ac laoreet nulla vestibulum adipiscing. Nam quis justo in augue auctor imperdiet. Curabitur aliquet orci sit amet est posuere consectetur.</p>
 ...
 ```
-## Root/Forum<a id="root-forum"/>
+## MainPage/ForumPage<a id="mainpage-forumpage"/>
 __myBody.xml__
 ```xml
 <body>
@@ -46,7 +46,7 @@ __post.xml__
   <p uses="message"/>
 </div>
 ```
-__root.html__
+__mainPage.html__
 ```xml
 <html>
   <head>
@@ -60,7 +60,7 @@ __root.html__
   </myBody>
 </html>
 ```
-__forum.html__
+__forumPage.html__
 ```html
 <html>
   <head>
