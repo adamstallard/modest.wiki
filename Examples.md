@@ -35,8 +35,15 @@ __myBody.xml__
 __thread.xml__
 ```xml
 <div>
-  <h1 uses="title"/>
+  <h2 uses="title"/>
   <div uses="posts"/>
+</div>
+```
+__post.xml__
+```xml
+<div>
+  <h3 uses="name"/>
+  <p uses="message"/>
 </div>
 ```
 __root.html__
@@ -47,7 +54,8 @@ __root.html__
   </head>
   <myBody>
     <content>
-      ...
+      <p>This is main content.</p>
+      <p>And this.</p>
     </content>
   </myBody>
 </html>
@@ -65,7 +73,10 @@ __forum.html__
          <thread dummy="true">
            <title>Fake Example Thread</title>
            <posts>
-             <p class="post">I like it.</p>
+             <post>
+               <name>John Doe</name>
+               <message>Fake post.</message>
+             </post>
            </posts>
          </thread>
        </div>
