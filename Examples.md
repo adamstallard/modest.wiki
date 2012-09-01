@@ -46,7 +46,7 @@ __post.xml__
   <p uses="message"/>
 </div>
 ```
-__mainPage-pre.html__
+__main-pre.html__
 ```xml
 <html>
   <head>
@@ -60,7 +60,7 @@ __mainPage-pre.html__
   </myBody>
 </html>
 ```
-__forumPage-pre.html__
+__forum-pre.html__
 ```html
 <html>
   <head>
