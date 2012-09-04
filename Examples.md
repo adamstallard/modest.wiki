@@ -16,7 +16,7 @@ __example-pre.xhtml__
   <include>lorem</include>
 </head>
 ...
-<lorem dummy="true"/>
+<lorem/>
 ...
 ```
 __example.xhtml__
