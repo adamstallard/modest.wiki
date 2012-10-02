@@ -32,7 +32,7 @@
     * [Html tags](#html-tags)
     * [The ``data`` attribute](#the-data-attribute)
     * [The ``remotedata`` attribute](#the-remotedata-attribute)
-* [Preprocessed Javascript](#server-side-javascript)
+* [Preprocessed Javascript](#preprocessed-javascript)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
@@ -114,7 +114,7 @@ __example.xhtml__
 ...
 ```
 ### Using Modest in Javascript<a id="using-modest-in-javascript"/>
-Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  They are also available to any [server-side javascript](#server-side-javascript).
+Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  They are also available to any [preprocessed javascript](#preprocessed-javascript).
 
 On the client-side (using ``modest.js``), only modules that were marked with ``client=true`` are available.
 
@@ -134,7 +134,7 @@ To load local data, use ``modest.data()``.
 ```javascript
 var out = modest.render('animal', modest.data('cow.json'));
 ```
-``modest.localData()`` will use node.js or jquery, depending on whether it is run on the client or the server.
+``modest.localData()`` will use node.js if it is run as [preprocessed javascript](#preprocessed-javascript), and jquery otherwise.
 
 #### ``remoteData``
 To load remote data, use ``modest.remoteData(_url_)``.
@@ -487,7 +487,7 @@ The ``remotedata`` attribute is used for loading data from a remote url.
 ```html
 <person remotedata="http://dataserver/person/bob"/>
 ```
-## Server-Side Javascript<a id="server-side-javascript"/>
+## Preprocessed Javascript<a id="preprocessed-javascript"/>
 Javascript can be marked to run on the server-side by setting ``pre="true"`` in the ``<script></script>`` tag.  When the ``modest`` command is run, the javascript will be executed and the script tag will be removed.
 
 __example-pre.xhtml__
