@@ -488,7 +488,7 @@ The ``remotedata`` attribute is used for loading data from a remote url.
 <person remotedata="http://dataserver/person/bob"/>
 ```
 ## Preprocessing Javascript<a id="preprocessing-javascript"/>
-Modest can preprocess javascript files.  Set the ``pre`` attribute to ``true`` in the ``<script></script>`` tag.  When the ``modest`` command is run, the javascript will be executed and the script tag will be removed.
+Modest can preprocess javascript files.  Mark a file for preprocessing by setting ``pre="true"`` in its ``<script>`` tag.  When the ``modest`` command is run, the javascript will be executed and the script tag will be removed.
 
 __example-pre.xhtml__
 ```html
@@ -497,7 +497,7 @@ __example-pre.xhtml__
     <include>animal</include>
   </head>
   <body>
-    <script src="addCow.js" server="true"></script>
+    <script src="addCow.js" pre="true"></script>
   </body>
 </html>
 ```
