@@ -32,7 +32,7 @@
     * [Html tags](#html-tags)
     * [The ``data`` attribute](#the-data-attribute)
     * [The ``remotedata`` attribute](#the-remotedata-attribute)
-* [Server-Side Javascript](#server-side-javascript)
+* [Preprocessed Javascript](#server-side-javascript)
 
 ## Installation<a id="installation"/>
 1. [Install node.js](http://nodejs.org/#download)
@@ -488,7 +488,7 @@ The ``remotedata`` attribute is used for loading data from a remote url.
 <person remotedata="http://dataserver/person/bob"/>
 ```
 ## Server-Side Javascript<a id="server-side-javascript"/>
-Javascript can be marked to run on the server-side by setting ``server="true"`` in the ``<script></script>`` tag.  When the ``modest`` command is run, the javascript will be executed and the script tag will be removed.
+Javascript can be marked to run on the server-side by setting ``pre="true"`` in the ``<script></script>`` tag.  When the ``modest`` command is run, the javascript will be executed and the script tag will be removed.
 
 __example-pre.xhtml__
 ```html
