@@ -90,6 +90,9 @@ modest <directories>
 ```
 Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.
 
+#### Directory Structure
+Since a single "modest.js" file is created per directory, directories should be organized so that html files using the same modules are located in the same directory.
+
 #### Dummy Elements<a id="dummy-elements"/>
 
 An element marked with the attribute ``dummy="true"`` will be included in previews, but excluded from compilation.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
