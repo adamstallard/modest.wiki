@@ -137,7 +137,7 @@ To load local data, use ``modest.data()``.
 ```javascript
 var out = modest.render('animal', modest.data('cow.json'));
 ```
-``modest.localData()`` will use node.js if it is run as [preprocessed javascript](#preprocessing-javascript), and jquery otherwise.
+``modest.data()`` will use node.js if it is run as [preprocessed javascript](#preprocessing-javascript), and jquery otherwise.
 
 #### ``remoteData``
 To load remote data, use ``modest.remoteData(_url_)``.
