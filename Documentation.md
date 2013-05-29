@@ -119,7 +119,7 @@ __example.html__
 ### Using Modest in Javascript<a id="using-modest-in-javascript"/>
 Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  They are also available to any [preprocessed javascript](#preprocessing-javascript).
 
-On the client-side (using ``modest.js``), only modules that had the ``client=true`` attribute in their ``include`` tag are available.
+On the client-side (using ``modest.js``), only modules that had the ``client`` attribute set to ``true`` in their ``include`` tag are available.
 
 #### Functions<a id="functions"/>
 
