@@ -102,8 +102,8 @@ __example-pre.html__
 ...
 <ul id="searchresults"/>
   <searchresult dummy="true"/>
-    <title>Sweedl</title>
-    <url>www.sweedl.com</url>
+    <title>Goalzen</title>
+    <url>www.goalzen.com</url>
     <description><lorem/><description/>
   </searchresult>
 </ul>
