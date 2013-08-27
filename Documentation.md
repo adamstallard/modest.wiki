@@ -6,7 +6,7 @@
     * [Previewing modest code](#previewing-modest-code)
         * [Including modules](#including-modules)
     * [Compiling modest code](#compiling-modest-code)
-        * [Dummy elements](#dummy-elements)
+        * [Demo elements](#demo-elements)
     * [Using modest in javascript](#using-modest-in-javascript)
         * [Functions](#functions)
              * [``render``](#render)
@@ -93,17 +93,17 @@ Compiling a directory will create a javascript file called ``modest.js`` that in
 #### Directory Structure
 Since a single ``modest.js`` file is created per directory, directories should be organized so that html files using the same modules are located in the same directory.
 
-#### Dummy Elements<a id="dummy-elements"/>
+#### Demo Elements<a id="demo-elements"/>
 
-An element marked with the attribute ``dummy="true"`` will be included in previews, but excluded from compilation.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
+An element marked with the attribute ``demo`` will be included in previews, but excluded from compilation.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
 
 __example-pre.html__
 ```html
 ...
 <ul id="searchresults"/>
-  <searchresult dummy="true"/>
+  <searchresult demo/>
     <title>Goalzen</title>
-    <url>www.goalzen.com</url>
+    <url>www.goalzen.org</url>
     <description><lorem/><description/>
   </searchresult>
 </ul>
