@@ -1,9 +1,10 @@
 ## Contents
 * [Basic Modest](#basic-modest)
-    * [The Modest Command](#the-modest-command)
-    * [Grunt-Modest](#grunt-modest)
+    * [The ``modest`` command](#the-modest-command)
+    * [Grunt-modest](#grunt-modest)
     * [The ``head`` section](#the-head-section)
-    * [Compiling modest HTML files](#compiling-modest-html-files)
+    * [Compiling modest html files](#compiling-modest-html-files)
+        * [Directory structure](#directory-structure)
         * [Demo elements](#demo-elements)
     * [Using modest in javascript](#using-modest-in-javascript)
         * [Functions](#functions)
@@ -52,10 +53,9 @@ or
 
 [Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
 
-### Including modules<a id="including-modules"/>
+### The ``head`` section<a id="the-head-section"/>
 Modules are included in the head after jquery and modest-preview.js, using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that this module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
 
-### The ``head`` section<a id="the-head-section"/>
 The ``head`` section of a modest html file (a ``-pre`` file) might look like this, with jquery (required) included first, then ``modest-preview.js`` and finally some ``include``d modules.
 ```html
 ...
@@ -67,15 +67,13 @@ The ``head`` section of a modest html file (a ``-pre`` file) might look like thi
   </head>
 ...
 ```
+### Compiling modest html files<a id="compiling-modest-html-files"/>
+Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.  The ``modest-preview.js`` ``<script>`` tag will be cleaned out, and the compiled html files will be placed next to the ``-pre`` files.
 
-### Compiling Modest HTML files<a id="compiling-modest-html-files"/>
-Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.  The ``modest-preview.js`` ``<script>`` tag will be cleaned out
-
-#### Directory Structure
+#### Directory Structure<a id="directory-structure"/>
 Since a single ``modest.js`` file is created per directory, directories should be organized so that html files using the same modules are located in the same directory.
 
 #### Demo Elements<a id="demo-elements"/>
-
 An element marked with the attribute ``demo`` will be included in previews, but excluded from compilation.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
 
 __example-pre.html__
