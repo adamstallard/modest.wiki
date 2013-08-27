@@ -41,7 +41,7 @@ Once you are ready to deploy to production, modest compiles into regular html.  
 1. [Install node.js](http://nodejs.org/#download)
 2. Install modest ``npm install -g modest``
 
-### The `Modest`` Command<a id="the-modest-command"/>
+### The ``Modest`` Command<a id="the-modest-command"/>
 ```bash
 cd <directory>
 modest
