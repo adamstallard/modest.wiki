@@ -47,7 +47,7 @@ cd <directory>
 modest
 ```
 or
-``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  It will also compile any files ending in ``-pre`` (plus an optional extension).  For example, ``index-pre.html`` (modest html) would become ``index.html`` (regular html).
+``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  It will also compile any files ending in ``-pre`` (plus an optional extension).  For example, ``index-pre.html`` would become ``index.html``.
 
 ### Grunt-modest<a id="grunt-modest"/>
 
