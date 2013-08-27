@@ -54,7 +54,7 @@ or
 [Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
 
 ### The ``head`` section<a id="the-head-section"/>
-Modules are included in the head after jquery and modest-preview.js, using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that this module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
+Modules are included in the head after jquery and modest-preview.js, using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that the module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
 
 The ``head`` section of a modest html file (a ``-pre`` file) might look like this, with jquery (required) included first, then ``modest-preview.js`` and finally some ``include``d modules.
 ```html
