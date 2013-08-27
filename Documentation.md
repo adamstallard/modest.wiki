@@ -83,7 +83,7 @@ __example-pre.html__
   <searchresult demo/>
     <title>Goalzen</title>
     <url>www.goalzen.org</url>
-    <description><lorem/><description/>
+    <description><lorem/></description>
   </searchresult>
 </ul>
 ...
