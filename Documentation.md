@@ -2,7 +2,7 @@
 * [Basic Modest](#basic-modest)
     * [The Modest Command](#the-modest-command)
     * [Grunt-Modest](#grunt-modest)
-    * [The ``head`` section](#the-head-section
+    * [The ``head`` section](#the-head-section)
     * [Compiling modest HTML files](#compiling-modest-html-files)
         * [Demo elements](#demo-elements)
     * [Using modest in javascript](#using-modest-in-javascript)
