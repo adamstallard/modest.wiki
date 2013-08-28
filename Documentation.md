@@ -32,7 +32,8 @@
     * [The ``remotedata`` attribute](#the-remotedata-attribute)
 * [Preprocessing Javascript](#preprocessing-javascript)
 
-<a id="basic-modest"/>## Basic Modest
+<a id="basic-modest"/>
+## Basic Modest
 Modest can be used by simply downloading [modest-preview.js](https://raw.github.com/goalzen/modest/master/lib/modest-preview.js) and including it in an html file.
 
 It allows you to write modest html which reuses html from [module-files](#module-files) you create.
