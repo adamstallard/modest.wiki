@@ -54,7 +54,7 @@ The ``head`` section of a modest html file (a ``-pre`` file) might look like thi
 ...
 ```
 
-When this file is loaded in a browser or an ide window, it will display as it would as if it were compiled.
+When this file is loaded in a browser or an ide window, it will display as it would if it were compiled.
 
 <a id="the-modest-command"/>
 ### The ``Modest`` Command
