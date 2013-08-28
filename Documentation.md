@@ -500,7 +500,8 @@ __example-pre.html__
 ```
 would result in the same output as the [html tags](#html-tags) example above.
 
-### The ``remotedata`` attribute<a id="the-remotedata-attribute"/>
+<a id="the-remotedata-attribute"/>
+### The ``remotedata`` attribute
 The ``remotedata`` attribute is used for loading data from a remote url.
 ```html
 <person remotedata="http://dataserver/person/bob"/>
