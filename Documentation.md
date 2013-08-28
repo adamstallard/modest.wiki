@@ -1,17 +1,16 @@
 ## Contents
 * [Basic Modest](#basic-modest)
-    * [The ``modest`` command](#the-modest-command)
-    * [Grunt-modest](#grunt-modest)
     * [The ``head`` section](#the-head-section)
-    * [Compiling modest html files](#compiling-modest-html-files)
-        * [Directory structure](#directory-structure)
-        * [Demo elements](#demo-elements)
-    * [Using modest in javascript](#using-modest-in-javascript)
-        * [Functions](#functions)
-             * [``render``](#render)
-             * [``data``](#data)
-             * [``remoteData``](#remoteData)
-    * [Command-line options](#command-line-options)
+    * [The ``modest`` command](#the-modest-command)
+    * [Directory structure](#directory-structure)
+    * [Grunt-modest](#grunt-modest)
+         * [Command-line options](#command-line-options) 
+    * [Demo elements](#demo-elements)
+* [Using modest in javascript](#using-modest-in-javascript)
+    * [Functions](#functions)
+         * [``render``](#render)
+         * [``data``](#data)
+         * [``remoteData``](#remoteData)
 * [Creating Modules](#creating-modules)
     * [Module files](#module-files)
     * [Module parameters](#module-parameters)
@@ -34,27 +33,12 @@
 * [Preprocessing Javascript](#preprocessing-javascript)
 
 ## Basic Modest<a id="basic-modest"/>
-Modest can be used by simply downloading [modest-preview.js](https://raw.github.com/goalzen/modest/master/lib/modest-preview.js) and including it in the ``head`` of an html file (before jquery).  The rest of the file can be written in modest html.  When the file is loaded in a browser or an ide window, it will display as it would as if it were compiled.
+Modest can be used by simply downloading [modest-preview.js](https://raw.github.com/goalzen/modest/master/lib/modest-preview.js)
 
-Once you are ready to deploy to production, modest compiles into regular html.  To do that, install the modest node package.
-
-1. [Install node.js](http://nodejs.org/#download)
-2. Install modest ``npm install -g modest``
-
-### The ``Modest`` Command<a id="the-modest-command"/>
-```bash
-cd <directory>
-modest
-```
-or
-``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  It will also compile any files ending in ``-pre`` (plus an optional extension).  For example, ``index-pre.html`` would become ``index.html``.
-
-### Grunt-modest<a id="grunt-modest"/>
-
-[Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
+It allows you to reuse html from [module-files](#module-files) you create.
 
 ### The ``head`` section<a id="the-head-section"/>
-Modules are included in the head after jquery and modest-preview.js, using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that the module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
+Modules are included using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that the module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
 
 The ``head`` section of a modest html file (a ``-pre`` file) might look like this, with jquery (required) included first, then ``modest-preview.js`` and finally some ``include``d modules.
 ```html
@@ -67,13 +51,36 @@ The ``head`` section of a modest html file (a ``-pre`` file) might look like thi
   </head>
 ...
 ```
-### Compiling modest html files<a id="compiling-modest-html-files"/>
-Compiling a directory will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.  The ``modest-preview.js`` ``<script>`` tag will be cleaned out, and the compiled html files will be placed next to the ``-pre`` files.
 
-#### Directory Structure<a id="directory-structure"/>
+When this file is loaded in a browser or an ide window, it will display as it would as if it were compiled.
+
+Once you are ready to deploy to production, you can compile a modest html file into regular html.  To do that, install the modest node package.
+
+1. [Install node.js](http://nodejs.org/#download)
+2. Install modest ``npm install -g modest``
+
+### The ``Modest`` Command<a id="the-modest-command"/>
+```bash
+cd <directory>
+modest
+```
+or
+``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  It will compile any files ending in ``-pre`` (plus an optional extension).  For example, ``index-pre.html`` would become ``index.html``.  It will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.  The ``modest-preview.js`` ``<script>`` tag will be cleaned out, and the compiled html files will be placed next to the ``-pre`` files.
+
+#### Command-line Options<a id="command-line-options"/>
+To see what options are available to the modest command, type
+```bash
+modest --help
+```
+
+### Directory Structure<a id="directory-structure"/>
 Since a single ``modest.js`` file is created per directory, directories should be organized so that html files using the same modules are located in the same directory.
 
-#### Demo Elements<a id="demo-elements"/>
+### Grunt-modest<a id="grunt-modest"/>
+
+[Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
+
+### Demo Elements<a id="demo-elements"/>
 An element marked with the attribute ``demo`` will be included in previews, but excluded from compilation.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
 
 __example-pre.html__
@@ -95,14 +102,14 @@ __example.html__
 </ul>
 ...
 ```
-### Using Modest in Javascript<a id="using-modest-in-javascript"/>
+## Using Modest in Javascript<a id="using-modest-in-javascript"/>
 Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  They are also available to any [preprocessed javascript](#preprocessing-javascript).
 
 On the client-side (using ``modest.js``), only modules that had the ``client`` attribute set to ``true`` in their ``include`` tag are available.
 
-#### Functions<a id="functions"/>
+### Functions<a id="functions"/>
 
-#### ``render``<a id="render"/>
+### ``render``<a id="render"/>
 To render a modest module in javascript, use the ``modest.render()`` function.
 ```javascript
 var out = modest.render('animal');
@@ -111,21 +118,16 @@ If the module takes parameters, supply them as an object.
 ```javascript
 var out = modest.render('animal', { name: "Lion", weight: "250 kg (550 lb)" });
 ```
-#### ``data``<a id="data"/>
+### ``data``<a id="data"/>
 To load local data, use ``modest.data()``.
 ```javascript
 var out = modest.render('animal', modest.data('cow.json'));
 ```
 ``modest.data()`` will use node.js if it is run as [preprocessed javascript](#preprocessing-javascript), and jquery otherwise.
 
-#### ``remoteData``
+### ``remoteData``
 To load remote data, use ``modest.remoteData(_url_)``.
 
-### Command-line Options<a id="command-line-options"/>
-To see what options are available to the modest command, type
-```bash
-modest --help
-```
 ## Creating Modules<a id="creating-modules"/>
 
 ### Module Files<a id="module-files"/>
