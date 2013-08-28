@@ -6,3 +6,6 @@ Some examples need to be compiled (they lack a script reference to "modest-previ
 [Here is an example](https://gist.github.com/adamstallard/6361248) of a gist that needs to be compiled, and [here is the same example](https://gist.github.com/adamstallard/6361304) in a version that can be previewed.
 
 ### Basic
+
+* [Basic Substitution 1](https://gist.github.com/adamstallard/6361248)
+* [Basic Substitution 2](https://gist.github.com/adamstallard/6361304)
