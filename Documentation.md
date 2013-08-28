@@ -86,8 +86,8 @@ modest --help
 ### Directory Structure
 Since a single ``modest.js`` file is created per directory, directories should be organized so that html files using the same modules are located in the same directory.
 
-### Grunt-modest<a id="grunt-modest"/>
-
+<a id="grunt-modest"/>
+### Grunt-modest
 [Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
 
 <a id="demo-elements"/>
