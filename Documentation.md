@@ -38,7 +38,8 @@ Modest can be used by simply downloading [modest-preview.js](https://raw.github.
 
 It allows you to write modest html which reuses html from [module-files](#module-files) you create.
 
-### The ``head`` section<a id="the-head-section"/>
+<a id="the-head-section"/>
+### The ``head`` section
 Modules are included using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that the module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
 
 The ``head`` section of a modest html file (a ``-pre`` file) might look like this, with jquery (required) included first, then ``modest-preview.js`` and finally some ``include``d modules.
@@ -54,8 +55,8 @@ The ``head`` section of a modest html file (a ``-pre`` file) might look like thi
 ```
 
 When this file is loaded in a browser or an ide window, it will display as it would as if it were compiled.
-
-### The ``Modest`` Command<a id="the-modest-command"/>
+<a id="the-modest-command"/>
+### The ``Modest`` Command
 Once you are ready to deploy to production, you can compile a modest html file into regular html.  To do that, install the modest node package.
 
 1. [Install node.js](http://nodejs.org/#download)
