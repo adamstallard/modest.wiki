@@ -54,12 +54,12 @@ The ``head`` section of a modest html file (a ``-pre`` file) might look like thi
 
 When this file is loaded in a browser or an ide window, it will display as it would as if it were compiled.
 
+### The ``Modest`` Command<a id="the-modest-command"/>
 Once you are ready to deploy to production, you can compile a modest html file into regular html.  To do that, install the modest node package.
 
 1. [Install node.js](http://nodejs.org/#download)
 2. Install modest ``npm install -g modest``
 
-### The ``Modest`` Command<a id="the-modest-command"/>
 ```bash
 cd <directory>
 modest
