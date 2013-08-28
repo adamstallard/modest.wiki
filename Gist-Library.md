@@ -1,3 +1,3 @@
-Feel free to add your complete and working gist to this page under an appropriate category.
+Add your complete and working gist to this page under an appropriate (or new) category.
 
 ### Basic
