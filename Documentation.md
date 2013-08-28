@@ -33,9 +33,9 @@
 * [Preprocessing Javascript](#preprocessing-javascript)
 
 ## Basic Modest<a id="basic-modest"/>
-Modest can be used by simply downloading [modest-preview.js](https://raw.github.com/goalzen/modest/master/lib/modest-preview.js)
+Modest can be used by simply downloading [modest-preview.js](https://raw.github.com/goalzen/modest/master/lib/modest-preview.js) and including it in an html file.
 
-It allows you to reuse html from [module-files](#module-files) you create.
+It allows you to write modest html which reuses html from [module-files](#module-files) you create.
 
 ### The ``head`` section<a id="the-head-section"/>
 Modules are included using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that the module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
