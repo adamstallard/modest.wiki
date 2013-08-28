@@ -52,7 +52,7 @@ __forum-pre.html__
   <myBody>
     <content>
       <div id="sidebar">
-         <thread dummy="true">
+         <thread demo>
            <title>Fake Example Thread</title>
            <posts>
              <post>
