@@ -60,12 +60,17 @@ Once you are ready to deploy to production, you can compile a modest html file i
 1. [Install node.js](http://nodejs.org/#download)
 2. Install modest ``npm install -g modest``
 
+then
+
 ```bash
 cd <directory>
 modest
 ```
 or
-``modest <dir1> <dir2> ...`` will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  It will compile any files ending in ``-pre`` (plus an optional extension).  For example, ``index-pre.html`` would become ``index.html``.  It will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.  The ``modest-preview.js`` ``<script>`` tag will be cleaned out, and the compiled html files will be placed next to the ``-pre`` files.
+```bash
+modest <dir1> <dir2> ...
+```
+This will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  It will compile any files ending in ``-pre`` (plus an optional extension).  For example, ``index-pre.html`` would become ``index.html``.  It will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.  The ``modest-preview.js`` ``<script>`` tag will be cleaned out, and the compiled html files will be placed next to the ``-pre`` files.
 
 #### Command-line Options<a id="command-line-options"/>
 To see what options are available to the modest command, type
