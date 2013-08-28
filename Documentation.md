@@ -95,7 +95,7 @@ __example-pre.html__
 </ul>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <ul id="searchresults"/>
@@ -173,7 +173,7 @@ __example-pre.html__
 </person>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <p class="person">A person named <span class="name">Bob</span>.</p>
@@ -200,7 +200,7 @@ __example-pre.html__
 </person>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <div class="person">
@@ -229,7 +229,7 @@ __example-pre.html__
 </animal>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <div class="animal">
@@ -258,7 +258,7 @@ __example-pre.html__
 </animal>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <div class="animal" id="frog">
@@ -293,7 +293,7 @@ __example-pre.html__
 </animal>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <div class="animal">
@@ -337,7 +337,7 @@ __example-pre.html__
 </infoForm>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <div class="infoForm">
@@ -367,7 +367,7 @@ __example-pre.html__
 </myLink>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <a class="myLink display" href="http://some_rad-site.com">go here</a>
@@ -416,7 +416,7 @@ __example-pre.html__
 <commentTest/>
 ...
 ```
-__example.html__
+__example.html (output)__
 ```html
 ...
 <div id="rootElement" class="commentTest">
@@ -500,7 +500,7 @@ var cow = {
 };
 $(document.body).append(modest.render('animal',cow));
 ```
-__example.html__
+__example.html (output)__
 ```html
 <html>
   <head>
