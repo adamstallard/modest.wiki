@@ -7,5 +7,5 @@ Some examples need to be compiled (they lack a script reference to "modest-previ
 
 ### Basic
 
-* [Basic Substitution 1](https://gist.github.com/adamstallard/6361248)
-* [Basic Substitution 2](https://gist.github.com/adamstallard/6361304)
+* [Including a module (previewable)](https://gist.github.com/adamstallard/6361248)
+* [Including a module (compile-only)](https://gist.github.com/adamstallard/6361304)
