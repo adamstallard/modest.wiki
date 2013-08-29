@@ -2,9 +2,9 @@
 * [Basic Modest](#basic-modest)
     * [The ``head`` section](#the-head-section)
     * [The ``modest`` command](#the-modest-command)
-        * [Command-line options](#command-line-options) 
+        * [Command-line options](#command-line-options)
+        * [Grunt-modest](#grunt-modest)  
     * [Directory structure](#directory-structure)
-    * [Grunt-modest](#grunt-modest)  
     * [Demo elements](#demo-elements)
 * [Using modest in javascript](#using-modest-in-javascript)
     * [Functions](#functions)
@@ -82,13 +82,13 @@ To see what options are available to the modest command, type
 modest --help
 ```
 
+<a id="grunt-modest"/>
+#### Grunt-modest
+[Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
+
 <a id="directory-structure"/>
 ### Directory Structure
 Since a single ``modest.js`` file is created per directory, directories should be organized so that html files using the same modules are located in the same directory.
-
-<a id="grunt-modest"/>
-### Grunt-modest
-[Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
 
 <a id="demo-elements"/>
 ### Demo Elements
