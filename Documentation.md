@@ -560,7 +560,7 @@ Modest creates output that conforms to both HTML and XHTML standards.  It will c
 Modest removes XML declarations (e.g. ``<?xml version="1.0"?>``), but preserves doctype declarations (e.g. ``<!doctype html>``).
 <a id="html-module-files"/>
 ### Module files
-Module files are XML by default, and if no extension is specified for an included module, ``.xml`` is assumed.  Most HTML snippets will do fine in an XML module.  The exception to this is if you want to use an HTML void element (such as ``<img>``) without the optional `` />`` ending in the tag.
+Module files are XML by default, and if no extension is specified for an included module, ``.xml`` is assumed.  Most HTML snippets will do fine as an XML module.  The exception to this is if you want to use an HTML void element (such as ``<img>``) without the optional `` />`` ending in the tag.
 
 To use a different extension for a module file, specify it in the include tag.  For example:
 ```HTML
