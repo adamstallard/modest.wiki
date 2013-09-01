@@ -152,7 +152,7 @@ To load remote data, use ``modest.remoteData(_url_)``.
 
 <a id="module-files"/>
 ### Module Files
-Modules are xml files with an ``.xml`` extension.  They are included in modest html files using ``<include></include>`` tags.  (The ``.xml`` extension is optional in the include tags.)  If they are in a different location than the html file, specify the relative location with the ``path`` attribute.
+Modules are xml files with an ``.xml`` extension ([with some exception](#html-module-files)).  They are included in modest html files using ``<include></include>`` tags.  (The ``.xml`` extension is optional in the include tags.)  If they are in a different location than the html file, specify the relative location with the ``path`` attribute.
 
 The content of the module will be substituted whenever a tag with its name is used in modest html.
 
