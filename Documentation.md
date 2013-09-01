@@ -559,7 +559,7 @@ Modest creates output that conforms to both HTML and XHTML standards.  It will c
 
 Modest removes XML declarations (e.g. ``<?xml version="1.0"?>``), but preserves doctype declarations (e.g. ``<!doctype html>``).
 
-Though modest output files conform to both standards, input files (``-pre`` files) are assumed to be html.  If you want to use XHTML in a modest html (``-pre``) file, include an XML declaration at the top, E.g.
+Though modest output files conform to both standards, input files (``-pre`` files) are assumed to be html.  If you want to use XHTML in a modest html (``-pre``) file, include an XML declaration at the top, e.g.
 ```XML
 <?xml version='1.0' encoding='UTF-8'?>
 ```
