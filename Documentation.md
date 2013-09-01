@@ -557,7 +557,7 @@ __example.html (output)__
 ### Compiling
 Modest creates output that conforms to both HTML and XHTML standards.  It will convert void HTML elements to use the optional `` />`` ending to conform to XHTML.  (E.g. ``<img>`` becomes ``<img />``).  It will convert self-closing tags to start and end tags to conform to HTML.  (E.g. ``<script />`` becomes ``<script></script>``).
 
-Modest removes XML declarations (e.g. ``<?xml version="1.0"?>``), but preserves doctype declarations (e.g. ``<!doctype html>``
+Modest removes XML declarations (e.g. ``<?xml version="1.0"?>``), but preserves doctype declarations (e.g. ``<!doctype html>``).
 <a id="html-module-files"/>
 ### Module files
 Module files are XML by default, and if no extension is specified for an included module, ``.xml`` is assumed.  Most HTML snippets will do fine in an XML module.  The exception to this is if you want to use an HTML void element (such as ``<img>``) without the optional `` />`` ending in the tag.
