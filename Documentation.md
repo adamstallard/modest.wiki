@@ -178,7 +178,7 @@ The name of the module is added as a class to its root element.  This makes it e
 
 <a id="module-parameters"/>
 ### Module Parameters
-Parameters can be handled in different ways, always with the ``uses`` attribute
+Parameters can be handled in different ways, always with the ``uses`` attribute.  Parameter names are case-insensitive.
 
 <a id="simple-parameters"/>
 #### Simple Parameters
