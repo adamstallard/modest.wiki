@@ -475,7 +475,7 @@ uses: name, url
 ```
 <a id="string-templates"/>
 ### String templates
-String templates are useful when there is a long text string that needs to be reused, but it can't easily be put into its own element.  For example
+String templates are useful when text needs to be reused, but it doesn't make sense to put it in its own element.  For example
 <a id="in-attributes"/>
 #### In attributes
 __greetButton.xml__
