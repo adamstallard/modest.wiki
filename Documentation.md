@@ -28,7 +28,7 @@
         * [Parameter declarations](#parameter-declarations)
     * [String templates](#string-templates)
         * [in attributes](#in-attributes)
-        * [in elements](#in-elements)
+        * [for element content](#for-element-content)
 * [Loading Data](#loading-data)
     * [Html tags](#html-tags)
     * [The ``data`` attribute](#the-data-attribute)
@@ -484,14 +484,16 @@ uses: name
 <button type="button" uses="onclick={{alert('Hello, {{name}}')}}">Greet</button>
 ```
 The outer double-braces indicate that a string template will be used for the ``onclick`` attribute.  ``{{name}}`` will get replaced by the value of the ``name`` parameter.
-<a id="in-elements"/>
-#### As elements
+<a id="for-element-content"/>
+#### For element content
 A string template can be used to generate an element's content.  For example
+
 __greeting.xml__
 ```xml
 <p uses="{{Hello, {{name}}}}" />
 ```
 is similar to
+
 __greeting.xml__
 ```xml
 <p>Hello, <span uses="name"/></p>
