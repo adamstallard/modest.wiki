@@ -483,7 +483,6 @@ __greetButton.xml__
 uses: name
 <button type="button" uses="onclick={{alert('Hello, {{name}}')}}">Greet</button>
 ```
-
 The outer double-braces indicate that a string template will be used for the ``onclick`` attribute.  ``{{name}}`` will get replaced by the value of the ``name`` parameter.
 
 __example-pre.html__
