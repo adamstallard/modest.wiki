@@ -493,7 +493,6 @@ __example-pre.html__
 </greetButton>
 ...
 ```
-
 __example.html (output)__
 ```html
 ...
