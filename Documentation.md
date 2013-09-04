@@ -496,7 +496,7 @@ might compile to
 ```html
 <p class="greeting">Hello, Bob</p>
 ```
-With plain parameter substitution instead of a string template 
+With plain parameter substitution instead 
 
 __greeting.xml__
 ```xml
