@@ -26,6 +26,9 @@
         * [Minus parameters](#minus-parameters)
     * [Module comments](#module-comments)
         * [Parameter declarations](#parameter-declarations)
+    * [String templates](#string-templates)
+        * [in attributes](#in-attributes)
+        * [in elements](#in-elements)
 * [Loading Data](#loading-data)
     * [Html tags](#html-tags)
     * [The ``data`` attribute](#the-data-attribute)
@@ -469,6 +472,37 @@ uses: name, url
 <span>
   <a uses="name href=url"/>
 </span>
+```
+<a id="string-templates"/>
+### String templates
+String templates are useful when there is a long text string that needs to be reused, but it can't easily be put into its own element.  For example
+<a id="in-attributes"/>
+#### In attributes
+__greetButton.xml__
+```xml
+uses: name
+<button type="button" uses="onclick={{alert('Hello, {{name}}')}}">Greet</button>
+```
+The outer double-braces indicate that a string template will be used for the ``onclick`` attribute.  ``{{name}}`` will get replaced by the value of the ``name`` parameter.
+<a id="in-elements"/>
+#### As elements
+A string template can be used to generate an element's content.  For example
+__greeting.xml__
+```xml
+<p uses="{{Hello, {{name}}}}" />
+```
+is similar to
+__greeting.xml__
+```xml
+<p>Hello, <span uses="name"/></p>
+```
+but the first results in something like
+```html
+<p class="greeting">Hello, Bob</p>
+```
+and the second results in
+```html
+<p>Hello, <span class="greeting">Bob</span></p> 
 ```
 <a id="loading-data"/>
 ## Loading Data
