@@ -484,6 +484,22 @@ uses: name
 <button type="button" uses="onclick={{alert('Hello, {{name}}')}}">Greet</button>
 ```
 The outer double-braces indicate that a string template will be used for the ``onclick`` attribute.  ``{{name}}`` will get replaced by the value of the ``name`` parameter.
+
+__example-pre.html__
+```html
+...
+<greetButton>
+  <name>Bob</name>
+</greetButton>
+...
+```
+
+__example.html (output)__
+```html
+...
+<button type="button" class="greetButton" onclick="alert('Hello, Bob')">Greet</button>
+...
+```
 <a id="for-element-content"/>
 #### For element content
 A string template can be used to generate an element's content.  For example
