@@ -490,13 +490,13 @@ A string template can be used to generate an element's content.  For example
 
 __greeting.xml__
 ```xml
-<p uses="{{Hello, {{name}}}}" />
+<p uses="{{Hello, {{name}}}}"/>
 ```
 might compile to
 ```html
 <p class="greeting">Hello, Bob</p>
 ```
-whereas
+With plain parameter substitution instead of a string template 
 
 __greeting.xml__
 ```xml
