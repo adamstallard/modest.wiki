@@ -29,7 +29,7 @@
     * [String templates](#string-templates)
         * [in attributes](#in-attributes)
         * [for element content](#for-element-content)
-* [Loading Data](#loading-data)
+* [Supplying Module Parameters](#supplying-module-parameters)
     * [Html tags](#html-tags)
     * [The ``data`` attribute](#the-data-attribute)
     * [The ``remotedata`` attribute](#the-remotedata-attribute)
@@ -140,7 +140,7 @@ var out = modest.render('animal', { name: "Lion", weight: "250 kg (550 lb)" });
 ```
 <a id="data"/>
 ### ``data``
-To load local data, use ``modest.data()``.
+To load parameters from a local json file, use ``modest.data()``.
 ```javascript
 var out = modest.render('animal', modest.data('cow.json'));
 ```
@@ -148,7 +148,7 @@ var out = modest.render('animal', modest.data('cow.json'));
 
 <a id="remoteData"/>
 ### ``remoteData``
-To load remote data, use ``modest.remoteData(_url_)``.
+To load parameters from a remote url, use ``modest.remoteData(_url_)``.
 
 <a id="creating-modules"/>
 ## Creating Modules
@@ -521,11 +521,11 @@ might compile to
 ```html
 <p>Hello, <span class="greeting">Bob</span></p> 
 ```
-<a id="loading-data"/>
-## Loading Data
-_Loading data from javascript is described in [Using Modest in Javascript](#using-modest-in-javascript)_.
+<a id="supplying-module-parameters"/>
+## Supplying Module Parameters
+_Supplying module parameters from javascript is described in [Using Modest in Javascript](#using-modest-in-javascript)_.
 
-The methods for loading data into a template are listed below in order of preference.  If data from two methods conflict, the more-preferred method will override the less-preferred method.
+The methods for supplying module parameters are listed below in order of preference.  If parameters from two methods conflict, the more-preferred method will override the less-preferred method.
 * html tags
 * the ``data`` attribute
 * the ``remotedata`` attribute
@@ -558,7 +558,7 @@ would result in the same output as the [html tags](#html-tags) example above.
 
 <a id="the-remotedata-attribute"/>
 ### The ``remotedata`` attribute
-The ``remotedata`` attribute is used for loading data from a remote url.
+The ``remotedata`` attribute is used for loading parameters from a remote url.
 ```html
 <person remotedata="http://dataserver/person/bob"/>
 ```
