@@ -6,7 +6,7 @@
         * [Grunt-modest](#grunt-modest)  
     * [Directory structure](#directory-structure)
     * [Demo elements](#demo-elements)
-* [Using modest in javascript](#using-modest-in-javascript)
+* [Using Modest in Javascript](#using-modest-in-javascript)
     * [Functions](#functions)
          * [``render``](#render)
          * [``data``](#data)
