@@ -492,17 +492,17 @@ __greeting.xml__
 ```xml
 <p uses="{{Hello, {{name}}}}" />
 ```
-is similar to
+might compile to
+```html
+<p class="greeting">Hello, Bob</p>
+```
+whereas
 
 __greeting.xml__
 ```xml
 <p>Hello, <span uses="name"/></p>
 ```
-but the first results in something like
-```html
-<p class="greeting">Hello, Bob</p>
-```
-and the second results in
+might compile to
 ```html
 <p>Hello, <span class="greeting">Bob</span></p> 
 ```
