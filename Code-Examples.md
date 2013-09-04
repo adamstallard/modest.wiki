@@ -10,3 +10,7 @@ Some examples need to be compiled (they lack a script reference to "modest-previ
 * [Include a module (previewable)](https://gist.github.com/adamstallard/6361304)
 * [Include a module (compile-only)](https://gist.github.com/adamstallard/6361248)
 * [Include a module from a different directory](https://gist.github.com/adamstallard/6384076)
+
+### Advanced
+
+* [Reuse part of an attribute string with a string template](https://gist.github.com/adamstallard/6433091)
