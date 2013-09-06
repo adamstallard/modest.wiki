@@ -163,18 +163,31 @@ __hello.xml__
 ```xml
 <p>Hello World.</p>
 ```
-__main-pre.html__
+__main-pre.xhtml__
 ```html
-...
-<hello/>
-...
+<?xml version='1.0' encoding='UTF-8'?>
+<!doctype html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <include>hello</include>
+  </head>
+  <body>
+    <hello/>
+  </body>
+</html>
 ```
 Would be rendered as
 
-__main.html (output)__
+__main.xhtml (output)__
 ```html
-...
-<p class="hello">Hello World.</p>
+<!doctype html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+  </head>
+  <body>
+    <p class="hello">Hello World.</p>
+  </body>
+</html>
 ...
 ```
 The name of the module is added as a class to its root element.  This makes it easy to find in javascript or css.
