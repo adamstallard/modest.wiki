@@ -188,7 +188,6 @@ __main.xhtml (output)__
     <p class="hello">Hello World.</p>
   </body>
 </html>
-...
 ```
 The name of the module is added as a class to its root element.  This makes it easy to find in javascript or css.
 
