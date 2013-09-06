@@ -171,7 +171,7 @@ __main-pre.html__
 ```
 Would be rendered as
 
-__main.html__
+__main.html (output)__
 ```html
 ...
 <p class="hello">Hello World.</p>
