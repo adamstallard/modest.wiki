@@ -104,7 +104,7 @@ __example-pre.html__
 ```html
 ...
 <ul id="searchresults"/>
-  <searchresult demo/>
+  <searchresult demo>
     <title>Goalzen</title>
     <url>www.goalzen.org</url>
     <description><lorem/></description>
