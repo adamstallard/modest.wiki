@@ -103,7 +103,7 @@ An element marked with the attribute ``demo`` will be included in previews, but 
 __example-pre.html__
 ```html
 ...
-<ul id="searchresults"/>
+<ul id="searchresults">
   <searchresult demo>
     <title>Goalzen</title>
     <url>www.goalzen.org</url>
@@ -115,7 +115,7 @@ __example-pre.html__
 __example.html (output)__
 ```html
 ...
-<ul id="searchresults"/>
+<ul id="searchresults">
 </ul>
 ...
 ```
