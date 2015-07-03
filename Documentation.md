@@ -519,7 +519,7 @@ __greeting.xml__
 ```xml
 <p uses="{{Hello, {{name}}}}"/>
 ```
-might compile to
+would compile to
 ```html
 <p class="greeting">Hello, Bob</p>
 ```
@@ -529,9 +529,9 @@ __greeting.xml__
 ```xml
 <p>Hello, <span uses="name"/></p>
 ```
-might compile to
+would compile to
 ```html
-<p>Hello, <span class="greeting">Bob</span></p> 
+<p class="greeting">Hello, <span class="name">Bob</span></p> 
 ```
 <a id="supplying-module-parameters"/>
 ## Supplying Module Parameters
