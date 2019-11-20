@@ -39,12 +39,14 @@
     * [Module files](#html-module-files)
 
 <a id="basic-modest"/>
+
 ## Basic Modest
 Modest can be used by simply downloading [modest-preview.js](https://raw.github.com/goalzen/modest/master/lib/modest-preview.js) and including it in an html file.
 
 It allows you to write modest html which reuses html from [module-files](#module-files) you create.
 
 <a id="the-head-section"/>
+
 ### The ``head`` section
 Modules are included using ``<include><include/>`` tags.  The name of the module (with an optional .xml at the end) goes between the tags.  The optional ``path`` attribute gives the relative location of the module (default is the current location).  ``client="true"`` indicates that the module will be available to client-side javascript.  (See [Using modest in javascript](#using-modest-in-javascript).)
 
@@ -63,6 +65,7 @@ The ``head`` section of a modest html file (a ``-pre`` file) might look like thi
 When this file is loaded in a browser or an ide window, it will display as it would if it were compiled.
 
 <a id="the-modest-command"/>
+
 ### The ``modest`` Command
 Once you are ready to deploy to production, you can compile a modest html file into regular html.  To do that, install the modest node package.
 
@@ -82,6 +85,7 @@ modest <dir1> <dir2> ...
 This will prepare one or more directories for use with modest by copying the "modest-preview.js" script into that directory.  It will compile any files ending in ``-pre`` (plus an optional extension).  For example, ``index-pre.html`` would become ``index.html``.  It will create a javascript file called ``modest.js`` that includes compiled versions of any modules that had ``client="true"`` in their include tags.  A ``<script>`` tag referencing ``modest.js`` will be automatically added to the compiled files (after the body tag) so that any javascript included by the compiled files can use the modules.  The ``modest-preview.js`` ``<script>`` tag will be cleaned out, and the compiled html files will be placed next to the ``-pre`` files.
 
 <a id="command-line-options"/>
+
 #### Command-line Options
 To see what options are available to the modest command, type
 ```bash
@@ -89,14 +93,17 @@ modest --help
 ```
 
 <a id="grunt-modest"/>
+
 #### Grunt-modest
 [Grunt-modest](https://github.com/goalzen/grunt-modest) is an alternative to using the ``modest`` command.
 
 <a id="directory-structure"/>
+
 ### Directory Structure
 Since a single ``modest.js`` file is created per directory, directories should be organized so that html files using the same modules are located in the same directory.
 
 <a id="demo-elements"/>
+
 ### Demo Elements
 An element marked with the attribute ``demo`` will be included in previews, but excluded from compilation.  This lets designers see how programmatically-added elements would look--and communicate this to developers--without having to know about or create helper functions.
 
@@ -120,15 +127,18 @@ __example.html (output)__
 ...
 ```
 <a id="using-modest-in-javascript"/>
+
 ## Using Modest in Javascript
 Modest modules and the ``modest`` class with its functions are available to any javascript run in the same context as either ``modest-preview.js`` or ``modest.js``.  They are also available to any [preprocessed javascript](#preprocessing-javascript).
 
 On the client-side (using ``modest.js``), only modules that had the ``client`` attribute set to ``true`` in their ``include`` tag are available.
 
 <a id="functions"/>
+
 ### Functions
 
 <a id="render"/>
+
 ### ``render``
 To render a modest module in javascript, use the ``modest.render()`` function.
 ```javascript
@@ -139,6 +149,7 @@ If the module takes parameters, supply them as an object.
 var out = modest.render('animal', { name: "Lion", weight: "250 kg (550 lb)" });
 ```
 <a id="data"/>
+
 ### ``data``
 To load parameters from a local json file, use ``modest.data()``.
 ```javascript
@@ -147,13 +158,16 @@ var out = modest.render('animal', modest.data('cow.json'));
 ``modest.data()`` will use node.js if it is run as [preprocessed javascript](#preprocessing-javascript), and jquery otherwise.
 
 <a id="remoteData"/>
+
 ### ``remoteData``
 To load parameters from a remote url, use ``modest.remoteData(_url_)``.
 
 <a id="creating-modules"/>
+
 ## Creating Modules
 
 <a id="module-files"/>
+
 ### Module Files
 Modules are usually xml files with an ``.xml`` extension.  ([See exceptions](#html-module-files).)  They are included in modest html files using ``<include></include>`` tags.  (The ``.xml`` extension can be omitted in the include tags.)  If they are in a different location than the html file, specify the relative location with the ``path`` attribute.
 
@@ -192,12 +206,14 @@ __main.xhtml (output)__
 The name of the module is added as a class to its root element.  This makes it easy to find in javascript or css.
 
 <a id="module-parameters"/>
+
 ### Module Parameters
 Parameters can be handled in different ways, always with the ``uses`` attribute.
 
 Parameter names are case-insensitive.
 
 <a id="simple-parameters"/>
+
 #### Simple Parameters
 The simplest use of a parameter is a straight-forward substitution of element content with parameter content.
 
@@ -253,6 +269,7 @@ __example.html (output)__
 Here, extra (optional) classes were added to the module elements to make it easier to find the different instances of "name."
 
 <a id="unused-parameters"/>
+
 #### Unused Parameters
 Elements representing unused parameters are omitted from the output.
 
@@ -282,6 +299,7 @@ __example.html (output)__
 See [Dependent Elements](#dependent-elements).
 
 <a id="placeholder-parameters"/>
+
 #### Placeholder Parameters
 Parameters can be left blank so they can be used a placeholders and filled in later.
 
@@ -319,6 +337,7 @@ $('#frog .weight').html(animals['frog'].weight);
 See [Dependent Elements](#dependent-elements).
 
 <a id="attribute-parameters"/>
+
 #### Attribute Parameters
 Attributes of module elements can also receive parameters.
 
@@ -353,6 +372,7 @@ For example:
 ```
 
 <a id="passthrough-parameters"/>
+
 #### Passthrough Parameters
 Passthrough parameters make it easy to forward parameters to inner modules.
 
@@ -397,6 +417,7 @@ __example.html (output)__
 The replaced element receives a class from each parameter it passes through.
 
 <a id="root-parameters"/>
+
 #### Root Parameters
 Parameters can be applied to the root element of a module
 
@@ -422,10 +443,12 @@ __example.html (output)__
 In this case, both the module name and the parameter name are added as classes to the replaced element.
 
 <a id="dependent-elements"/>
+
 ### Dependent Elements
 Module elements can be displayed depending on the existence of a parameter.
 
 <a id="plus-parameters"/>
+
 #### Plus Parameters
 A plus parameter causes an element to be displayed only if that parameter is supplied.
 
@@ -437,6 +460,7 @@ __contact.xml__
 </div>
 ```
 <a id="minus-parameters"/>
+
 #### Minus Parameters
 A minus parameter causes an element to be displayed only if that parameter is not supplied.
 
@@ -448,6 +472,7 @@ __animal.xml__
 </div>
 ```
 <a id="module-comments"/>
+
 ### Module Comments
 Text preceding the root element in a module is ignored, and can be used for comments.  A ``<comment>`` (or any other) tag with the "uses" attribute set to "+" is also ignored.  Any tags or text after the root element are ignored.
 
@@ -475,6 +500,7 @@ __example.html (output)__
 ...
 ```
 <a id="parameter-declarations"/>
+
 #### Parameter Declarations
 Parameters can be declared in the comment section.  This makes it easier to see what parameters a module takes.
 
@@ -486,9 +512,11 @@ uses: name, url
 </span>
 ```
 <a id="string-templates"/>
+
 ### String templates
 String templates are useful when text needs to be reused, but it doesn't make sense to put it in its own element.  For example
 <a id="in-attributes"/>
+
 #### In attributes
 __greetButton.xml__
 ```xml
@@ -512,6 +540,7 @@ __example.html (output)__
 ...
 ```
 <a id="for-element-content"/>
+
 #### For element content
 A string template can be used to generate an element's content.  For example
 
@@ -543,6 +572,7 @@ The methods for supplying module parameters are listed below in order of prefere
 * the ``remotedata`` attribute
 
 <a id="html-tags"/>
+
 ### Html tags
 This is the method used in the [Module Parameters](#module-parameters) examples.
 ```html
@@ -553,6 +583,7 @@ This is the method used in the [Module Parameters](#module-parameters) examples.
 The parameters are supplied by html tags inside the module element.
 
 <a id="the-data-attribute"/>
+
 ### The ``data`` attribute
 The ``data`` attribute gets the parameters from a local file. For example,
 
@@ -569,12 +600,14 @@ __example-pre.html__
 would result in the same output as the [html tags](#html-tags) example above.
 
 <a id="the-remotedata-attribute"/>
+
 ### The ``remotedata`` attribute
 The ``remotedata`` attribute is used for loading parameters from a remote url.
 ```html
 <person remotedata="http://dataserver/person/bob"/>
 ```
 <a id="preprocessing-javascript"/>
+
 ## Preprocessing Javascript
 Modest can preprocess javascript files.  When the ``modest`` command is run, it looks for ``<script>`` tags that have the ``pre`` attribute.   The javascript will be executed and the script tag will be removed.
 
@@ -617,8 +650,10 @@ __example.html (output)__
 </html>
 ```
 <a id="html-xml-xhtml"/>
+
 ## HTML, XML, and XHTML
 <a id="compiling"/>
+
 ### Compiling
 Modest creates output that conforms to both HTML and XHTML standards.  It will convert void HTML elements to use the optional `` />`` ending to conform to XHTML.  (E.g. ``<img>`` becomes ``<img />``).  It will convert self-closing tags to start and end tags to conform to HTML.  (E.g. ``<script/>`` becomes ``<script></script>``).
 
@@ -630,6 +665,7 @@ Though modest output files conform to both standards, input files (``-pre`` file
 ```
 This will alert the JSDOM that it should treat the file as XHTML.
 <a id="html-module-files"/>
+
 ### Module files
 Module files are XML by default, and if no extension is specified for an included module, ``.xml`` is assumed.  Most HTML snippets will do fine as an XML module.  The exception to this is if you want to use an HTML void element (such as ``<img>``) without the optional `` />`` ending in the tag.
 
